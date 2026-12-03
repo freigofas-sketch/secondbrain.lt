@@ -30,6 +30,16 @@ h1{font:600 clamp(34px,7vw,56px)/1.08 var(--f-display);margin:0 0 16px;text-wrap
 .role{color:#C9CED6;font-size:15px;margin:2px 0 10px}
 .card a{color:#fff;text-decoration:none;display:block;font-size:17px;padding:2px 0}
 .card a:hover{text-decoration:underline}
+.tic{border:1px solid var(--line);border-left:4px solid var(--brand);background:#fff;border-radius:14px;padding:24px 22px;margin:0 0 32px}
+.tic h2{font:600 clamp(22px,4vw,28px)/1.2 var(--f-display);margin:0 0 10px;text-wrap:balance}
+.tic p{margin:0 0 12px}
+.tic .rule{font-weight:500;margin:0 0 14px}
+.tic .proof{color:var(--muted);font-size:15px;margin:0 0 18px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;padding:11px 18px;border-radius:10px;text-decoration:none;font-weight:500;font-size:16px}
+.btn.main{background:var(--brand);color:#fff}
+.btn.alt{border:1px solid var(--brand);color:var(--brand)}
+.btn:hover{text-decoration:underline}
 footer{padding:28px 0;font:500 12px/1.4 var(--f-mono);color:var(--muted);border-top:1px solid var(--line)}
 @media (max-width:480px){.card{flex-direction:column;align-items:flex-start}}
 </style>
@@ -40,7 +50,18 @@ footer{padding:28px 0;font:500 12px/1.4 var(--f-mono);color:var(--muted);border-
 <p class="tag">DI valdymo sistema, kuri auga kartu su jumis</p>
 <h1>Antros smegenys. Pirmos visada jūsų.</h1>
 <p class="sub">Patyręs DI asistentas, kuris užsirašo kiekvieną jūsų pastabą. Po metų jis dirba taip, kaip jūs.</p>
-<p class="note">Naują svetainę baigiame kurti. Kol kas pasikalbėkime tiesiogiai.</p>
+<section class="tic" aria-labelledby="tic-h">
+<p class="tag">Turizmo informacijos centrams</p>
+<h2 id="tic-h">Patikrinkite informaciją, kol lankytojas dar tik planuoja.</h2>
+<p>SecondBrain surenka objektų informaciją ir parodo, ką verta pataisyti. Prie fakto matote šaltinį ir datą.</p>
+<p class="rule">DI paruošia. Jūs patvirtinate.</p>
+<p class="proof">Pirmajame turizmo centre per pirmą mėnesį darbuotojos patvirtino 12 DI paruoštų dokumentų.</p>
+<div class="btns">
+<a class="btn main" href="/turizmo-centrams/">Kaip tai veikia turizmo centrui →</a>
+<a class="btn alt" href="/turizmo-centrams/demo.html">Išbandyti pavyzdį</a>
+</div>
+</section>
+<p class="note">Kitoms sritims puslapius dar ruošiame. Kol kas pasikalbėkime tiesiogiai.</p>
 <div class="card">
 <img src="zilvinas-freigofas.jpg" alt="Žilvinas Freigofas">
 <div><b>Žilvinas Freigofas</b>
