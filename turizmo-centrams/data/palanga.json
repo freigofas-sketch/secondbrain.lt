@@ -1,0 +1,222 @@
+{
+  "klientas": "palanga",
+  "rodomas_vardas": "Palangos turizmo informacijos centras",
+  "svetaine": "https://www.visit-palanga.lt/",
+  "patikrinta": "2026-12-03",
+  "objektu_viso": 435,
+  "objektai": [
+    {
+      "pavadinimas": "Viešbutis „Amsterdam Plaza”",
+      "nuoroda": "https://www.visit-palanga.lt/apgyvendinimas/viesbutis-amsterdam-plaza/",
+      "svetaineje": {
+        "darbo_laikas": "Atvykimas nuo 15:00, išvykimas iki 12:00.",
+        "kaina": "",
+        "telefonas": "+37060110130"
+      },
+      "rasta": {
+        "laukas": "darbo_laikas",
+        "reiksme": "Viešbučio restoranas: I–III nedirba; IV 8:30–21:00; V–VI 8:30–22:00; VII 8:30–14:00.",
+        "saltinis": "https://www.amsterdamplaza.lt/kontaktai/",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Viešbutis „Grand Baltic Dunes“",
+      "nuoroda": "https://www.visit-palanga.lt/apgyvendinimas/viesbutis-grand-baltic-dunes/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37061522255"
+      },
+      "rasta": {
+        "laukas": "darbo_laikas",
+        "reiksme": "Registratūra dirba visą parą.",
+        "saltinis": "https://www.grandbalticdunes.com/paslaugos/",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Viešbutis „Info Hotel“",
+      "nuoroda": "https://www.visit-palanga.lt/apgyvendinimas/viesbutis-info-hotel/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37065659649"
+      },
+      "rasta": {
+        "laukas": "darbo_laikas",
+        "reiksme": "Viešbutis dirba visą parą (24/7).",
+        "saltinis": "https://www.infohotel.lt/",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Palangos kempingas",
+      "nuoroda": "https://www.visit-palanga.lt/apgyvendinimas/palangos-kempingas-compensa/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "Lova kupė – 14 Eur suaugusiam žmogui; laikotarpis apraše nenurodytas.",
+        "telefonas": "+37060088811"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Palangos kempingo Compensa viešbutis",
+      "nuoroda": "https://www.visit-palanga.lt/apgyvendinimas/palangos-kempingo-compensa-viesbutis/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37060088811"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Sanatorija – viešbutis „Gradiali“",
+      "nuoroda": "https://www.visit-palanga.lt/apgyvendinimas/sanatorija-viesbutis-gradiali/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37066722801; +37046031888"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Sodyba prie jūros",
+      "nuoroda": "https://www.visit-palanga.lt/apgyvendinimas/sodyba-prie-juros/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37069823738"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Viešbutis „Baltic Inn“",
+      "nuoroda": "https://www.visit-palanga.lt/apgyvendinimas/viesbutis-baltic-inn/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37046030400; +37069829020"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    }
+  ],
+  "renginiai": [
+    {
+      "pavadinimas": "„Žiemos akvarelės“ Gintaro muziejuje",
+      "data": "2026-12-31",
+      "vieta": "Palangos gintaro muziejus, Vytauto g. 17, Palanga",
+      "saltinis": "https://www.visit-palanga.lt/renginiai/gruodzio-31-osios-popiete-palangoje-ziemos-akvareles-gintaro-muziejuje/",
+      "yra_svetaineje": true
+    }
+  ],
+  "duk": [
+    {
+      "klausimas": "Koks lankymo ar paslaugų teikimo laikas: Viešbutis „Amsterdam Plaza”?",
+      "atsakymas": "Viešbučio restoranas: I–III nedirba; IV 8:30–21:00; V–VI 8:30–22:00; VII 8:30–14:00.",
+      "saltinis": "https://www.amsterdamplaza.lt/kontaktai/"
+    },
+    {
+      "klausimas": "Koks lankymo ar paslaugų teikimo laikas: Viešbutis „Grand Baltic Dunes“?",
+      "atsakymas": "Registratūra dirba visą parą.",
+      "saltinis": "https://www.grandbalticdunes.com/paslaugos/"
+    },
+    {
+      "klausimas": "Koks lankymo ar paslaugų teikimo laikas: Viešbutis „Info Hotel“?",
+      "atsakymas": "Viešbutis dirba visą parą (24/7).",
+      "saltinis": "https://www.infohotel.lt/"
+    },
+    {
+      "klausimas": "Kokį patvirtintą renginį galima aplankyti nurodytu laikotarpiu?",
+      "atsakymas": "2026-12-31: „Žiemos akvarelės“ Gintaro muziejuje. Vieta: Palangos gintaro muziejus, Vytauto g. 17, Palanga.",
+      "saltinis": "https://www.visit-palanga.lt/renginiai/gruodzio-31-osios-popiete-palangoje-ziemos-akvareles-gintaro-muziejuje/"
+    },
+    {
+      "klausimas": "Ar rytoj pasirinktoje vietoje bus laisva automobilio stovėjimo vieta?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Ar sausio 1–2 dienomis viešbutyje yra laisvas šeimos kambarys?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    }
+  ],
+  "suvestine": {
+    "be_darbo_laiko": 11,
+    "be_kainos": 11,
+    "seni_12men": 0,
+    "perziureta": 12,
+    "be_telefono": 0,
+    "atnaujinimo_data_rodoma": false,
+    "taikoma": 12,
+    "klasifikuota": 12
+  },
+  "katalogas_pilnas": true,
+  "katalogo_pastaba": "",
+  "grupe": "B",
+  "rinkodara": false
+}

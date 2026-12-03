@@ -1,0 +1,252 @@
+{
+  "klientas": "moletai",
+  "rodomas_vardas": "Molėtų turizmo ir verslo informacijos centras",
+  "svetaine": "https://www.infomoletai.lt/",
+  "patikrinta": "2026-12-03",
+  "objektu_viso": 321,
+  "objektai": [
+    {
+      "pavadinimas": "\"Adomėnų sodyba\"",
+      "nuoroda": "https://www.infomoletai.lt/apgyvendinimas/adomenu-sodyba/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37065679220"
+      },
+      "rasta": {
+        "laukas": "kaina",
+        "reiksme": "Visa sodyba parai – nuo 400 Eur.",
+        "saltinis": "http://www.adomenusodyba.lt",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Alkūnų sodyba",
+      "nuoroda": "https://www.infomoletai.lt/apgyvendinimas/akunu-sodyba/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37067014145"
+      },
+      "rasta": {
+        "laukas": "kaina",
+        "reiksme": "Senoji autentiška troba, 16 miegamų vietų – nuo 200 Eur; laikotarpis nenurodytas.",
+        "saltinis": "https://alkunusodyba.lt/",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "„Gilužio sodyba“",
+      "nuoroda": "https://www.infomoletai.lt/apgyvendinimas/giluzio-sodyba/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37068770088; +37061260081"
+      },
+      "rasta": {
+        "laukas": "kaina",
+        "reiksme": "Birželį–rugpjūtį sodybos nuoma darbo dienomis (I–IV) – 1 000 Eur; tai sezoninis įkainis.",
+        "saltinis": "https://www.giluziosodyba.lt/kainos-ir-uzimtumas",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "\"Eugenijos sodyba\"",
+      "nuoroda": "https://www.infomoletai.lt/apgyvendinimas/eugenijos-sodyba/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37065202446"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "„Įlankos sodyba“",
+      "nuoroda": "https://www.infomoletai.lt/apgyvendinimas/ilankos-sodyba/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37068638019"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Ilonos sodyba",
+      "nuoroda": "https://www.infomoletai.lt/apgyvendinimas/ilonos-sodyba/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37065476034"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Jaurų sodyba",
+      "nuoroda": "https://www.infomoletai.lt/apgyvendinimas/jauru-sodyba/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37067088452"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Kačiūniškių kaimo sodyba",
+      "nuoroda": "https://www.infomoletai.lt/apgyvendinimas/kaciuniskiu-kaimo-sodyba/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37069874414"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    }
+  ],
+  "renginiai": [
+    {
+      "pavadinimas": "Menininkų rezidencijos parodos pristatymas",
+      "data": "2026-12-04",
+      "saltinis": "https://www.infomoletai.lt/renginys/menininku-rezidencijos-parodos-pristatymas/20261204/",
+      "vieta": "Videniškių vienuolyno muziejus, Šilelio g. 6A",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "Eglės įžiebimo šventė",
+      "data": "2026-12-04",
+      "saltinis": "https://www.infomoletai.lt/renginys/egles-iziebimo-svente/20261204/",
+      "vieta": "Molėtai",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "Moletų simuliatorių akademijos atidarymas",
+      "data": "2026-12-05",
+      "saltinis": "https://www.infomoletai.lt/renginys/moletu-simuliatoriu-akademijos-atidarymas/20261205/",
+      "vieta": "Vilniaus g. 66, Molėtai",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "LĖTAI x SONORA / Guest shift",
+      "data": "2026-12-05",
+      "saltinis": "https://www.infomoletai.lt/renginys/letai-x-sonora-guest-shift/20261205/",
+      "vieta": "„Lėtai“, Vilniaus g. 83, Molėtai",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "Grupės „Baltos Varnos“ koncertas",
+      "data": "2026-12-08",
+      "saltinis": "https://www.infomoletai.lt/renginys/grupes-baltos-varnos-koncertas/20261208/",
+      "vieta": "Molėtų kultūros centras, Inturkės g. 4",
+      "yra_svetaineje": true
+    }
+  ],
+  "duk": [
+    {
+      "klausimas": "Kokia skelbiama paslaugos kaina: \"Adomėnų sodyba\"?",
+      "atsakymas": "Visa sodyba parai – nuo 400 Eur.",
+      "saltinis": "http://www.adomenusodyba.lt"
+    },
+    {
+      "klausimas": "Kokia skelbiama paslaugos kaina: Alkūnų sodyba?",
+      "atsakymas": "Senoji autentiška troba, 16 miegamų vietų – nuo 200 Eur; laikotarpis nenurodytas.",
+      "saltinis": "https://alkunusodyba.lt/"
+    },
+    {
+      "klausimas": "Kokia skelbiama paslaugos kaina: „Gilužio sodyba“?",
+      "atsakymas": "Birželį–rugpjūtį sodybos nuoma darbo dienomis (I–IV) – 1 000 Eur; tai sezoninis įkainis.",
+      "saltinis": "https://www.giluziosodyba.lt/kainos-ir-uzimtumas"
+    },
+    {
+      "klausimas": "Kokį patvirtintą renginį galima aplankyti nurodytu laikotarpiu?",
+      "atsakymas": "2026-12-04: Menininkų rezidencijos parodos pristatymas. Vieta: Videniškių vienuolyno muziejus, Šilelio g. 6A.",
+      "saltinis": "https://www.infomoletai.lt/renginys/menininku-rezidencijos-parodos-pristatymas/20261204/"
+    },
+    {
+      "klausimas": "Ar rytoj pasirinktoje vietoje bus laisva automobilio stovėjimo vieta?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Ar sausio 1–2 dienomis viešbutyje yra laisvas šeimos kambarys?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    }
+  ],
+  "suvestine": {
+    "be_darbo_laiko": 12,
+    "be_kainos": 12,
+    "seni_12men": 0,
+    "perziureta": 12,
+    "be_telefono": 0,
+    "atnaujinimo_data_rodoma": false,
+    "taikoma": 12,
+    "klasifikuota": 12
+  },
+  "katalogas_pilnas": true,
+  "katalogo_pastaba": "",
+  "grupe": "A",
+  "rinkodara": true
+}

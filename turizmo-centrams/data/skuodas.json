@@ -1,0 +1,210 @@
+{
+  "klientas": "skuodas",
+  "rodomas_vardas": "VšĮ Skuodo rajono turizmo informacijos centras",
+  "svetaine": "https://www.infoskuodas.lt/",
+  "patikrinta": "2026-12-03",
+  "objektu_viso": 164,
+  "objektai": [
+    {
+      "pavadinimas": "Vaclovo Into akmenų muziejus",
+      "nuoroda": "https://www.infoskuodas.lt/lankytinos-vietos/mosedzio-miestelis/",
+      "svetaineje": {
+        "darbo_laikas": "II 09:00 — 18:00; III 09:00 — 18:00; IV 09:00 — 18:00; V 09:00 — 18:00; VI 09:00 — 18:00",
+        "kaina": "",
+        "telefonas": "+37044076291; +37066951667"
+      },
+      "rasta": {
+        "laukas": "kaina",
+        "reiksme": "Bilietas suaugusiajam – 4 Eur.",
+        "saltinis": "https://www.akmenumuziejus.lt/bilieto-kainos-ir-ekskursijos-vadovo-paslaugos/",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Dvaras RA",
+      "nuoroda": "https://www.infoskuodas.lt/apgyvendinimas/dvaras-ra/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37061530714"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Kavinė - baras Mosėdyje",
+      "nuoroda": "https://www.infoskuodas.lt/maistas/kavine-baras-mosedyje/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37065351642; +37065364567"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Motelis-kavinė „Gintagnė“",
+      "nuoroda": "https://www.infoskuodas.lt/apgyvendinimas/motelis-kavine-gintagne/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "Pusryčiai vienam asmeniui – 5 Eur; kambarių kainos nurodytos be pusryčių.",
+        "telefonas": "+37044043744; +37065681171"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Kavinė „Vespera“",
+      "nuoroda": "https://www.infoskuodas.lt/maistas/kavine-vespera/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37061003595"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Baidarių nuoma",
+      "nuoroda": "https://www.infoskuodas.lt/pramogos-ka-veikti/baidariu-nuoma/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37060044536"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Dvaralio dvarvietė, vad. Petriške",
+      "nuoroda": "https://www.infoskuodas.lt/lankytinos-vietos/dvaralio-dvarviete-vad-petriske/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "telefonas"
+      ],
+      "taikoma": false
+    },
+    {
+      "pavadinimas": "Kivylių dvaras",
+      "nuoroda": "https://www.infoskuodas.lt/lankytinos-vietos/kivyliu-dvaras/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37061589273"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [],
+      "taikoma": false
+    }
+  ],
+  "renginiai": [],
+  "duk": [
+    {
+      "klausimas": "Kiek kainuoja apsilankymas: Vaclovo Into akmenų muziejus?",
+      "atsakymas": "Bilietas suaugusiajam – 4 Eur.",
+      "saltinis": "https://www.akmenumuziejus.lt/bilieto-kainos-ir-ekskursijos-vadovo-paslaugos/"
+    },
+    {
+      "klausimas": "Kur pavalgyti su vaikais ir rasti vaikų meniu?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Kur netoli pasirinkto objekto nemokamai palikti automobilį?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Ar galima aplankyti objektus su šunimi?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Kur galima išsinuomoti vaikišką dviratį?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Ar reikia iš anksto rezervuoti ekskursiją užsienio kalba?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    }
+  ],
+  "suvestine": {
+    "be_darbo_laiko": 7,
+    "be_kainos": 9,
+    "seni_12men": 0,
+    "perziureta": 13,
+    "be_telefono": 2,
+    "atnaujinimo_data_rodoma": false,
+    "taikoma": 10,
+    "klasifikuota": 13
+  },
+  "katalogas_pilnas": false,
+  "katalogo_pastaba": "Rasta tik dalis katalogo. Nurodytas mažiausias patvirtintas įrašų skaičius.",
+  "grupe": "B",
+  "rinkodara": true
+}

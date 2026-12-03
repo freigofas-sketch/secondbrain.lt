@@ -1,0 +1,239 @@
+{
+  "klientas": "vilkaviskis",
+  "rodomas_vardas": "Vilkaviškio turizmo ir verslo informacijos centras",
+  "svetaine": "https://www.vilkaviskisinfo.lt/",
+  "patikrinta": "2026-12-03",
+  "objektu_viso": 118,
+  "objektai": [
+    {
+      "pavadinimas": "Viešbutis-kempingas „Viktorija“",
+      "nuoroda": "https://www.vilkaviskisinfo.lt/apgyvendinimas/viesbutis-kempingas-viktorija/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37034247521; +37069870328"
+      },
+      "rasta": {
+        "laukas": "kaina",
+        "reiksme": "Dvivietis viešbučio kambarys vienai parai – nuo 56 Eur.",
+        "saltinis": "https://viktoraspa.com/1/",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Paežerių dvaras",
+      "nuoroda": "https://www.vilkaviskisinfo.lt/lankytinos-vietos/paezeriu-dvaras/",
+      "svetaineje": {
+        "darbo_laikas": "II 09:00 — 17:00; III 09:00 — 17:00; IV 09:00 — 17:00; V 09:00 — 17:00; VI 10:00 — 18:00; VII 11:00 — 16:00",
+        "kaina": "",
+        "telefonas": "+37066951842; +37034246268"
+      },
+      "rasta": {
+        "laukas": "kaina",
+        "reiksme": "Viso komplekso (rūmų, bokšto, oficinos ir ledainės) lankymas suaugusiajam – 7 Eur.",
+        "saltinis": "https://paezeriai.lt/bilietai-ir-kainos/",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Svečių namai „Robeda“",
+      "nuoroda": "https://www.vilkaviskisinfo.lt/apgyvendinimas/sveciu-namai-robeda/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37061676113"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "„Aukso ragas“",
+      "nuoroda": "https://www.vilkaviskisinfo.lt/maistas/aukso-ragas/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37034246317"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Baidarių nuoma Vilkaviškyje",
+      "nuoroda": "https://www.vilkaviskisinfo.lt/pramogos-ka-veikti/baidariu-nuoma-vilkaviskyje/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37065573002; +37065658202"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Jono Basanavičiaus gimtinė ir Lietuvos tautinio atgimimo ąžuolynas",
+      "nuoroda": "https://www.vilkaviskisinfo.lt/lankytinos-vietos/jono-basanaviciaus-gimtoji-sodyba-ir-lietuvos-tautinio-atgimimo-azuolynas/",
+      "svetaineje": {
+        "darbo_laikas": "I — V 09:00 — 17:00; VI 10:00 — 17:00",
+        "kaina": "",
+        "telefonas": "+37034269365"
+      },
+      "rasta": {
+        "laukas": "kaina",
+        "reiksme": "Bilietas suaugusiajam – 5 Eur.",
+        "saltinis": "https://lnm.lt/muziejai/jono-basanaviciaus-gimtine/",
+        "data": "2026-12-03"
+      },
+      "truksta": [],
+      "taikoma": false
+    },
+    {
+      "pavadinimas": "Alvito dvaras",
+      "nuoroda": "https://www.vilkaviskisinfo.lt/lankytinos-vietos/alvito-dvaras/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "telefonas"
+      ],
+      "taikoma": false
+    },
+    {
+      "pavadinimas": "Bartninkų dvaras",
+      "nuoroda": "https://www.vilkaviskisinfo.lt/lankytinos-vietos/bartninku-dvaras/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "telefonas"
+      ],
+      "taikoma": false
+    }
+  ],
+  "renginiai": [
+    {
+      "pavadinimas": "„Ant langų lelijos baltos“",
+      "data": "2026-12-04",
+      "saltinis": "https://www.vilkaviskisinfo.lt/renginys/ant-langu-lelijos-baltos/20261204/",
+      "vieta": "Vilkaviškis J. Basanavičiaus a. , LT-70101 Vilkaviškis",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "Kalėdinės dirbtuvės „Šv. Kalėdų link“",
+      "data": "2026-12-08",
+      "saltinis": "https://www.vilkaviskisinfo.lt/renginys/kaledines-dirbtuves-sv-kaledu-link/20261208/",
+      "vieta": "Vilkaviškio kultūros centras Vytauto g. 28, Vilkaviškis",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "Didžiųjų Šelvių kaimo kalėdinės eglutės įžiebimo šventė",
+      "data": "2026-12-12",
+      "saltinis": "https://www.vilkaviskisinfo.lt/renginys/didziuju-selviu-kaimo-kaledines-eglutes-iziebimo-svente/20261212/",
+      "vieta": "Didieji Šelviai Stoties g. 18, Didieji Šelviai",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "Varinių pučiamųjų instrumentų „Brass LT“ ir Vilkaviškio jaunimo orkestrų koncertas  „Visi už muziką...!“",
+      "data": "2026-12-13",
+      "saltinis": "https://www.vilkaviskisinfo.lt/renginys/variniu-puciamuju-instrumentu-brass-lt-ir-vilkaviskio-jaunimo-orkestru-koncertas-visi-uz-muzika/20261213/",
+      "vieta": "Vilkaviškio kultūros centras Vytauto g. 28, Vilkaviškis",
+      "yra_svetaineje": true
+    }
+  ],
+  "duk": [
+    {
+      "klausimas": "Kiek kainuoja apsilankymas: Viešbutis-kempingas „Viktorija“?",
+      "atsakymas": "Dvivietis viešbučio kambarys vienai parai – nuo 56 Eur.",
+      "saltinis": "https://viktoraspa.com/1/"
+    },
+    {
+      "klausimas": "Kiek kainuoja apsilankymas: Paežerių dvaras?",
+      "atsakymas": "Viso komplekso (rūmų, bokšto, oficinos ir ledainės) lankymas suaugusiajam – 7 Eur.",
+      "saltinis": "https://paezeriai.lt/bilietai-ir-kainos/"
+    },
+    {
+      "klausimas": "Kiek kainuoja apsilankymas: Jono Basanavičiaus gimtinė ir Lietuvos tautinio atgimimo ąžuolynas?",
+      "atsakymas": "Bilietas suaugusiajam – 5 Eur.",
+      "saltinis": "https://lnm.lt/muziejai/jono-basanaviciaus-gimtine/"
+    },
+    {
+      "klausimas": "Kur pavalgyti su vaikais ir rasti vaikų meniu?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Kur netoli pasirinkto objekto nemokamai palikti automobilį?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Ar galima aplankyti objektus su šunimi?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    }
+  ],
+  "suvestine": {
+    "be_darbo_laiko": 7,
+    "be_kainos": 9,
+    "seni_12men": 0,
+    "perziureta": 12,
+    "be_telefono": 2,
+    "atnaujinimo_data_rodoma": false,
+    "taikoma": 9,
+    "klasifikuota": 12
+  },
+  "katalogas_pilnas": false,
+  "katalogo_pastaba": "Rasta tik dalis katalogo. Nurodytas mažiausias patvirtintas įrašų skaičius.",
+  "grupe": "B",
+  "rinkodara": true
+}

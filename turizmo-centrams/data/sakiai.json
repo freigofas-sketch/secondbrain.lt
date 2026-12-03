@@ -1,0 +1,249 @@
+{
+  "klientas": "sakiai",
+  "rodomas_vardas": "Šakių turizmo ir verslo informacijos centras",
+  "svetaine": "https://www.visitsakiai.lt/",
+  "patikrinta": "2026-12-03",
+  "objektu_viso": 294,
+  "objektai": [
+    {
+      "pavadinimas": "Baseinas Šakių JKSC",
+      "nuoroda": "https://www.visitsakiai.lt/pramogos-ka-veikti/baseinas-sakiai-jaunimo-kurybos-ir-sporto-centras/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37034551771; +37034560187"
+      },
+      "rasta": {
+        "laukas": "darbo_laikas",
+        "reiksme": "I 15:00–21:00; II–V 8:00–21:00; VI–VII 10:00–21:00.",
+        "saltinis": "https://sakiujksc.lt/baseino-darbo-laikas/",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Zyplių dvaras",
+      "nuoroda": "https://www.visitsakiai.lt/lankytinos-vietos/zypliu-dvaro-sodyba/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "Savarankiškas dvaro lankymas suaugusiajam – 4 Eur.",
+        "telefonas": "+37034544123"
+      },
+      "rasta": {
+        "laukas": "darbo_laikas",
+        "reiksme": "Spalio–balandžio mėn.: I–IV 8:00–17:00, V 8:00–15:45 (pietūs 12:00–12:45), VI 10:00–15:30; VII tik susitarus grupei virš 15 asmenų.",
+        "saltinis": "https://zypliudvaras.lt/?cat=34",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "darbo_laikas"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Viešbutis \"Zyplių dvaro oficina\"",
+      "nuoroda": "https://www.visitsakiai.lt/apgyvendinimas/zypliu-dvaro-oficina/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37061468883"
+      },
+      "rasta": {
+        "laukas": "darbo_laikas",
+        "reiksme": "Viešbutis veikia visą parą. Atvykimas nuo 15:00; išvykimas iki 12:00.",
+        "saltinis": "https://kuchmistrai.lt/vidaus-tvarkos-taisykles/",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": ",,Margiškių dvaras\"",
+      "nuoroda": "https://www.visitsakiai.lt/apgyvendinimas/margiskiu-dvaras/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37065688332"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Kavinė \"Katas\"",
+      "nuoroda": "https://www.visitsakiai.lt/maistas/kavine-katas/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37061376097"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Bulvės muziejus",
+      "nuoroda": "https://www.visitsakiai.lt/lankytinos-vietos/bulves-muziejus/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "Skirtingų bulvių veislių degustacija – 4 Eur.",
+        "telefonas": "+37068747791"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Paliekio dvaras",
+      "nuoroda": "https://www.visitsakiai.lt/apgyvendinimas/paliekio-dvaras/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37068741489"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Branduoliškių (Aukštojo Gelgaudiškio) buv. dvaro sodybos fragmentas",
+      "nuoroda": "https://www.visitsakiai.lt/lankytinos-vietos/branduoliskiu-aukstojo-gelgaudiskio-buv-dvaro-sodybos-fragmentas/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "telefonas"
+      ],
+      "taikoma": false
+    }
+  ],
+  "renginiai": [
+    {
+      "pavadinimas": "Ačiū, kad šalia esi...",
+      "data": "2026-12-04",
+      "saltinis": "https://www.visitsakiai.lt/renginys/aciu-kad-salia-esi/20261204/",
+      "vieta": "Zanavykų muziejus Lukšiai",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "ŠAKIŲ KALĖDŲ EGLĖS ĮŽIEBIMO ŠVENTĖ",
+      "data": "2026-12-04",
+      "saltinis": "https://www.visitsakiai.lt/renginys/sakiu-kaledu-egles-iziebimo-svente/20261204/",
+      "vieta": "Šakių skveras",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "Koncertas \"Pasidalinkim gerumu\"",
+      "data": "2026-12-08",
+      "saltinis": "https://www.visitsakiai.lt/renginys/koncertas-pasidalinkim-gerumu/20261208/",
+      "vieta": "Šakių kultūros centras Nepriklausomybės 7",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "Šventiniai renginiai Kidulių dvare",
+      "data": "2026-12-09",
+      "saltinis": "https://www.visitsakiai.lt/renginys/sventiniai-renginiai-kiduliu-dvare/20261209/",
+      "vieta": "Kidulių dvaras Nemuno g. 66, Kiduliai",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "Kalėdų eglės įžiebimo šventė Kiduliuose",
+      "data": "2026-12-09",
+      "saltinis": "https://www.visitsakiai.lt/renginys/kaledu-egles-iziebimo-svente-kiduliuose/20261209/",
+      "vieta": "Kidulių dvaras Nemuno g. 66, Kiduliai",
+      "yra_svetaineje": true
+    }
+  ],
+  "duk": [
+    {
+      "klausimas": "Kada galima apsilankyti: Baseinas Šakių JKSC?",
+      "atsakymas": "I 15:00–21:00; II–V 8:00–21:00; VI–VII 10:00–21:00.",
+      "saltinis": "https://sakiujksc.lt/baseino-darbo-laikas/"
+    },
+    {
+      "klausimas": "Kada galima apsilankyti: Zyplių dvaras?",
+      "atsakymas": "Spalio–balandžio mėn.: I–IV 8:00–17:00, V 8:00–15:45 (pietūs 12:00–12:45), VI 10:00–15:30; VII tik susitarus grupei virš 15 asmenų.",
+      "saltinis": "https://zypliudvaras.lt/?cat=34"
+    },
+    {
+      "klausimas": "Kada galima apsilankyti: Viešbutis \"Zyplių dvaro oficina\"?",
+      "atsakymas": "Viešbutis veikia visą parą. Atvykimas nuo 15:00; išvykimas iki 12:00.",
+      "saltinis": "https://kuchmistrai.lt/vidaus-tvarkos-taisykles/"
+    },
+    {
+      "klausimas": "Kur pavalgyti su vaikais ir rasti vaikų meniu?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Kur netoli pasirinkto objekto nemokamai palikti automobilį?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Ar galima aplankyti objektus su šunimi?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    }
+  ],
+  "suvestine": {
+    "be_darbo_laiko": 8,
+    "be_kainos": 7,
+    "seni_12men": 0,
+    "perziureta": 13,
+    "be_telefono": 1,
+    "atnaujinimo_data_rodoma": false,
+    "taikoma": 12,
+    "klasifikuota": 13
+  },
+  "katalogas_pilnas": false,
+  "katalogo_pastaba": "Rasta tik dalis katalogo. Nurodytas mažiausias patvirtintas įrašų skaičius.",
+  "grupe": "B",
+  "rinkodara": true
+}

@@ -1,0 +1,211 @@
+{
+  "klientas": "kaisiadorys",
+  "rodomas_vardas": "Kaišiadorių turizmo ir verslo informacijos centras",
+  "svetaine": "https://kaisiadorysinfo.lt/",
+  "patikrinta": "2026-12-03",
+  "objektu_viso": 70,
+  "objektai": [
+    {
+      "pavadinimas": "Kaišiadorių restoranas",
+      "nuoroda": "https://kaisiadorysinfo.lt/ka-veikti/kaisiadoriu-restoranas/",
+      "svetaineje": {
+        "darbo_laikas": "I–V 10:00–16:00; VI–VII nedirba (TIC įrašo atnaujinimas 2022-01-24).",
+        "kaina": "",
+        "telefonas": "+37068799834; +37034652368"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Laukynės sodyba",
+      "nuoroda": "https://kaisiadorysinfo.lt/ka-veikti/laukynes-sodyba/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37064594311"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Restoranas „Bačkonys”",
+      "nuoroda": "https://kaisiadorysinfo.lt/ka-veikti/restoranas-backonys/",
+      "svetaineje": {
+        "darbo_laikas": "I–VII 11:00–22:00 (TIC įrašo atnaujinimas 2020-03-17).",
+        "kaina": "",
+        "telefonas": "+37061141435"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Restoranas „Skardis”",
+      "nuoroda": "https://kaisiadorysinfo.lt/ka-veikti/restoranas-skardis/",
+      "svetaineje": {
+        "darbo_laikas": "II–IV ir VII 11:00–20:00; V–VI 11:00–22:00; I nedirba.",
+        "kaina": "",
+        "telefonas": "+37064943232"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Restoranas „Toskana”",
+      "nuoroda": "https://kaisiadorysinfo.lt/ka-veikti/restoranas-toskana/",
+      "svetaineje": {
+        "darbo_laikas": "I–IV 10:00–23:00; V–VI 11:00–24:00; VII 11:00–23:00 (TIC įrašo atnaujinimas 2020-03-17).",
+        "kaina": "",
+        "telefonas": "+37034653653"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Cinamono sodyba",
+      "nuoroda": "https://kaisiadorysinfo.lt/ka-veikti/sodyba-cinamon/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37067373618"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Sodyba „Rasa“",
+      "nuoroda": "https://kaisiadorysinfo.lt/ka-veikti/sodyba-rasa/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37061495879"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Darsūniškio dvarvietė/piliavietė",
+      "nuoroda": "https://kaisiadorysinfo.lt/ka-veikti/darsuniskio-dvarviete-piliaviete/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "telefonas"
+      ],
+      "taikoma": false
+    }
+  ],
+  "renginiai": [],
+  "duk": [
+    {
+      "klausimas": "Ar rytoj pasirinktoje vietoje bus laisva automobilio stovėjimo vieta?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Ar sausio 1–2 dienomis viešbutyje yra laisvas šeimos kambarys?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Kur šiandien pavalgyti su vaikais?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Ar pasirinktas objektas visiškai pritaikytas vežimėliui?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Kuris restoranas dabar priimtų dešimties žmonių grupę?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Ar galima atvykti su augintiniu?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    }
+  ],
+  "suvestine": {
+    "be_darbo_laiko": 7,
+    "be_kainos": 11,
+    "seni_12men": 8,
+    "perziureta": 12,
+    "be_telefono": 1,
+    "atnaujinimo_data_rodoma": true,
+    "taikoma": 11,
+    "klasifikuota": 12
+  },
+  "katalogas_pilnas": false,
+  "katalogo_pastaba": "Rasta tik dalis katalogo. Nurodytas mažiausias patvirtintas įrašų skaičius.",
+  "grupe": "B",
+  "rinkodara": false
+}

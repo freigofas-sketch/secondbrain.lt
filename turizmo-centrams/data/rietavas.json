@@ -1,0 +1,348 @@
+{
+  "klientas": "rietavas",
+  "rodomas_vardas": "Rietavo turizmo ir verslo informacijos centras",
+  "svetaine": "https://www.visitrietavas.lt/",
+  "patikrinta": "2026-12-03",
+  "objektu_viso": 113,
+  "objektai": [
+    {
+      "pavadinimas": "Rietavo Oginskių kultūros istorijos muziejus",
+      "nuoroda": "https://www.visitrietavas.lt/lankytinos-vietos/rietavo-oginskiu-kulturos-istorijos-muziejus/",
+      "svetaineje": {
+        "darbo_laikas": "I–V 8–17. Savaitgalio lankymo sąlyga nenurodyta",
+        "kaina": "",
+        "telefonas": "+37044868992; +37069821426"
+      },
+      "rasta": {
+        "laukas": "darbo_laikas",
+        "reiksme": "I–V 8–17, VI–VII pagal išankstinį užsakymą.",
+        "saltinis": "http://www.oginskiriet.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_id[1]=565&_m_e_id=3&_menu_i_id=90;0&no_cache=1",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Apgyvendinimo paslaugos „Veiklus Rietavas“",
+      "nuoroda": "https://www.visitrietavas.lt/apgyvendinimas/apgyvendinimo-paslaugos-veiklus-rietavas/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37066561596"
+      },
+      "rasta": {
+        "laukas": "kaina",
+        "reiksme": "Viešbučio tipo dvivietis kambarys su dvigule lova, 1 para – 30 Eur.",
+        "saltinis": "https://veiklusrietavas.lt/apgyvendinimas/kainorastis/",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Rietavo Oginskių kultūros, istorijos muziejaus edukacijos",
+      "nuoroda": "https://www.visitrietavas.lt/edukacijos/rietavo-oginskiu-kulturos-istorijos-muziejaus-edukacijos-1/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37044868992"
+      },
+      "rasta": {
+        "laukas": "kaina",
+        "reiksme": "Edukacija grupei iki 20 moksleivių – 15 Eur; papildomai lankytojo bilietas moksleiviui – 1 Eur, taikomos kainoraščio lengvatos.",
+        "saltinis": "http://www.oginskiriet.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_id[1]=565&_m_e_id=3&_menu_i_id=90;0&no_cache=1",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Rietavo baseinas",
+      "nuoroda": "https://www.visitrietavas.lt/pramogos-ka-veikti/rietavo-baseinas/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37066621661"
+      },
+      "rasta": {
+        "laukas": "kaina",
+        "reiksme": "Vandens pramogos ir sauna suaugusiajam, 2 val. – 7 Eur.",
+        "saltinis": "https://veiklusrietavas.lt/plaukimo-baseinas/kainorastis/",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Kraštotyros muziejus Tverų gimnazijoje",
+      "nuoroda": "https://www.visitrietavas.lt/lankytinos-vietos/krastotyros-muziejus-tveru-gimnazijoje/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37044841295"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Apgyvendinimo paslauga „Toli toli karalystė“",
+      "nuoroda": "https://www.visitrietavas.lt/apgyvendinimas/apgyvendinimo-paslauga-toli-toli-karalyste/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37069800695"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Nakvynės namai  - bed and breakfast „Muskatas“",
+      "nuoroda": "https://www.visitrietavas.lt/apgyvendinimas/nakvynes-namai-bed-and-breakfast-muskatas/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37062217442"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Picerija „Ballero“",
+      "nuoroda": "https://www.visitrietavas.lt/maistas/picerija-ballero/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37062338779"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Rietavo dvaro karietinė",
+      "nuoroda": "https://www.visitrietavas.lt/lankytinos-vietos/rietavo-savivaldybes-kulturos-centras-rietavo-turizmo-ir-verslo-informacijos-centras-buvusi-karietine-arklides/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "telefonas",
+        "reiksme": "+37065205524 (karietinėje įsikūręs Rietavo turizmo ir verslo informacijos centras).",
+        "saltinis": "https://rietavovic.lt/lt/turizmui",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "telefonas"
+      ],
+      "taikoma": false
+    },
+    {
+      "pavadinimas": "Aukštojo tyro telmologinio draustinio apžvalgos bokštas",
+      "nuoroda": "https://www.visitrietavas.lt/lankytinos-vietos/aukstojo-tyro-telmologinio-draustinio-apzvalgos-bokstas/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "telefonas"
+      ],
+      "taikoma": false
+    },
+    {
+      "pavadinimas": "Rietavo parkas",
+      "nuoroda": "https://www.visitrietavas.lt/lankytinos-vietos/rietavo-parkas/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "telefonas"
+      ],
+      "taikoma": false
+    },
+    {
+      "pavadinimas": "Skroblio piliakalnis",
+      "nuoroda": "https://www.visitrietavas.lt/lankytinos-vietos/skroblio-piliakalnis/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "telefonas"
+      ],
+      "taikoma": false
+    }
+  ],
+  "renginiai": [
+    {
+      "pavadinimas": "Paroda \"Daba Medingėnų - 2026\"",
+      "data": "2026-12-04",
+      "vieta": "Rietavo Oginskių kultūros istorijos muziejus",
+      "saltinis": "https://www.visitrietavas.lt/renginys/paroda-daba-medingenu-2026/20261204/",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "Kalėdų eglės įžiebimo šventė",
+      "data": "2026-12-05",
+      "vieta": "Rietavo Laisvės aikštė",
+      "saltinis": "https://www.visitrietavas.lt/renginys/kaledu-egles-iziebimo-svente/20261205/",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "Šokių vakaras Rietave",
+      "data": "2026-12-05",
+      "vieta": "„Veiklus Rietavas“, L. Ivinskio g. 5",
+      "saltinis": "https://www.visitrietavas.lt/renginys/sokiu-vakaras-rietave-1/20261205/",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "Kurkime kartu",
+      "data": "2026-12-06",
+      "vieta": "Rietavo kultūros centro Medingėnų filialas",
+      "saltinis": "https://www.visitrietavas.lt/renginys/kurkime-kartu/20261206/",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "Kalėdų eglutės įžiebimo šventė Tveruose",
+      "data": "2026-12-09",
+      "vieta": "Tverų miestelio skverelis",
+      "saltinis": "https://www.visitrietavas.lt/renginys/kaledu-eglutes-iziebimo-svente-tveruose/20261209/",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "Miuziklas - Kai meilė vadinosi laisve",
+      "data": "2026-12-11",
+      "vieta": "Rietavo kultūros centras",
+      "saltinis": "https://www.visitrietavas.lt/renginys/miuziklas-kai-meile-vadinosi-laisve/20261211/",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "Tradicinis Kalėdinis padėkos vakaras",
+      "data": "2026-12-28",
+      "vieta": "Rietavo savivaldybės kultūros centras",
+      "saltinis": "https://www.visitrietavas.lt/renginys/tradicinis-kaledinis-padekos-vakaras/20261228/",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "Naujųjų metų naktis Rietave",
+      "data": "2026-12-31",
+      "vieta": "Ivinskio g. 5, Rietavas",
+      "saltinis": "https://www.visitrietavas.lt/renginys/naujuju-metu-naktis-rietave/20261231/",
+      "yra_svetaineje": true
+    }
+  ],
+  "duk": [
+    {
+      "klausimas": "Kiek kainuoja Rietavo muziejaus lankytojo bilietas?",
+      "atsakymas": "Lankytojo bilietas – 2 Eur.",
+      "saltinis": "http://www.oginskiriet.lt/l.php?tmpl_into[0]=index&tmpl_name[0]=m_site_index2&tmpl_into[1]=middle&tmpl_id[1]=565&_m_e_id=3&_menu_i_id=90;0&no_cache=1"
+    },
+    {
+      "klausimas": "Kaip susisiekti su karietinėje veikiančiu turizmo centru?",
+      "atsakymas": "+37065205524 (karietinėje įsikūręs Rietavo turizmo ir verslo informacijos centras).",
+      "saltinis": "https://rietavovic.lt/lt/turizmui"
+    },
+    {
+      "klausimas": "Koks artimiausias renginys gruodžio 4–6 dienomis?",
+      "atsakymas": "2026-12-05: Kalėdų eglės įžiebimo šventė. Vieta: Rietavo Laisvės aikštė.",
+      "saltinis": "https://www.visitrietavas.lt/renginys/kaledu-egles-iziebimo-svente/20261205/"
+    },
+    {
+      "klausimas": "Kur šiandien pavalgyti su vaikais, kad būtų laisvas staliukas ir žaidimų kampelis?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Ar prie pasirinkto objekto dabar yra laisva nemokama automobilio stovėjimo vieta?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Ar pasirinktas viešbutis turi laisvą šeimos kambarį sausio 1–2 dienomis?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    }
+  ],
+  "suvestine": {
+    "be_darbo_laiko": 31,
+    "be_kainos": 33,
+    "seni_12men": 0,
+    "perziureta": 113,
+    "be_telefono": 77,
+    "atnaujinimo_data_rodoma": false,
+    "taikoma": 33,
+    "klasifikuota": 113
+  },
+  "katalogas_pilnas": true,
+  "katalogo_pastaba": "",
+  "grupe": "A",
+  "rinkodara": true
+}

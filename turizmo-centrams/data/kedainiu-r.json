@@ -1,0 +1,213 @@
+{
+  "klientas": "kedainiu-r",
+  "rodomas_vardas": "VšĮ Kėdainių turizmo ir verslo informacijos centras",
+  "svetaine": "https://kedainiutvic.lt/",
+  "patikrinta": "2026-12-03",
+  "objektu_viso": 192,
+  "objektai": [
+    {
+      "pavadinimas": "1863 metų sukilimo muziejus ir Tėvo Stanislovo liturginio meno saugotuvės",
+      "nuoroda": "https://kedainiutvic.lt/lankytina-vieta/1863-metu-sukilimo-muziejus-ir-tevo-stanislovo-liturginio-meno-saugotuves/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37064512407"
+      },
+      "rasta": {
+        "laukas": "darbo_laikas",
+        "reiksme": "I–VII 9:00–17:00; šventinėmis dienomis nedirba, prieš šventes dirba valanda trumpiau.",
+        "saltinis": "https://kedainiumuziejus.lt/lt/padaliniai/1863-metu-sukilimo-muziejus",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Kėdainių krašto muziejus",
+      "nuoroda": "https://kedainiutvic.lt/lankytina-vieta/kedainiu-krasto-muziejus-2/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37034753685"
+      },
+      "rasta": {
+        "laukas": "darbo_laikas",
+        "reiksme": "2026-12-09–2027-01-05 muziejus nedirbs dėl ekspozicijų įrengimo. Nuo sausio 6 d. prieinama dalis ekspozicijų.",
+        "saltinis": "https://kedainiumuziejus.lt/lt/padaliniai/kedainiu-krasto-muziejus",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Janinos Monkutės-Marks muziejus-galerija",
+      "nuoroda": "https://kedainiutvic.lt/lankytina-vieta/janinos-monkutes-marks-muziejus-galerija/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37034757398"
+      },
+      "rasta": {
+        "laukas": "kaina",
+        "reiksme": "Muziejaus-galerijos lankymas nemokamas.",
+        "saltinis": "https://kedainiumuziejus.lt/padaliniai/janinos-monkutes-marks-muziejus-galerija/",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "7 rūšių midaus degustacija - Sodyba „Pas bitininką“",
+      "nuoroda": "https://kedainiutvic.lt/lankytina-vieta/7-rusiu-midaus-degustacija-sodyba-pas-bitininka/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "Degustacija 10 Eur žmogui; grupė nuo 10 iki maždaug 50 žmonių.",
+        "telefonas": "+37063964080"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Agurkų ledai - Restoranas „Grėjaus namas“",
+      "nuoroda": "https://kedainiutvic.lt/lankytina-vieta/agurku-ledai-restoranas-grejaus-namas/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37034751500"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Česlovo Milošo mylimiausi - Restoranas-viešbutis Senoji Smilga",
+      "nuoroda": "https://kedainiutvic.lt/lankytina-vieta/ceslovo-miloso-mylimiausi-restoranas-viesbutis-smilga/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37061678313; +37034767224"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Apytalaukio dvaras",
+      "nuoroda": "https://kedainiutvic.lt/lankytina-vieta/apytalaukio-dvaras/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "telefonas"
+      ],
+      "taikoma": false
+    },
+    {
+      "pavadinimas": "Dotnuvos dvaras ir parkas",
+      "nuoroda": "https://kedainiutvic.lt/lankytina-vieta/dotnuvos-dvaras-ir-parkas/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "telefonas"
+      ],
+      "taikoma": false
+    }
+  ],
+  "renginiai": [],
+  "duk": [
+    {
+      "klausimas": "Koks lankymo ar paslaugų teikimo laikas: 1863 metų sukilimo muziejus ir Tėvo Stanislovo liturginio meno saugotuvės?",
+      "atsakymas": "I–VII 9:00–17:00; šventinėmis dienomis nedirba, prieš šventes dirba valanda trumpiau.",
+      "saltinis": "https://kedainiumuziejus.lt/lt/padaliniai/1863-metu-sukilimo-muziejus"
+    },
+    {
+      "klausimas": "Kokia skelbiama paslaugos kaina: Janinos Monkutės-Marks muziejus-galerija?",
+      "atsakymas": "Muziejaus-galerijos lankymas nemokamas.",
+      "saltinis": "https://kedainiumuziejus.lt/padaliniai/janinos-monkutes-marks-muziejus-galerija/"
+    },
+    {
+      "klausimas": "Koks lankymo ar paslaugų teikimo laikas: Kėdainių krašto muziejus?",
+      "atsakymas": "2026-12-09–2027-01-05 muziejus nedirbs dėl ekspozicijų įrengimo. Nuo sausio 6 d. prieinama dalis ekspozicijų.",
+      "saltinis": "https://kedainiumuziejus.lt/lt/padaliniai/kedainiu-krasto-muziejus"
+    },
+    {
+      "klausimas": "Ar rytoj pasirinktoje vietoje bus laisva automobilio stovėjimo vieta?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Ar sausio 1–2 dienomis viešbutyje yra laisvas šeimos kambarys?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Kur šiandien pavalgyti su vaikais?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    }
+  ],
+  "suvestine": {
+    "be_darbo_laiko": 7,
+    "be_kainos": 6,
+    "seni_12men": 0,
+    "perziureta": 12,
+    "be_telefono": 4,
+    "atnaujinimo_data_rodoma": false,
+    "taikoma": 8,
+    "klasifikuota": 12
+  },
+  "katalogas_pilnas": true,
+  "katalogo_pastaba": "",
+  "grupe": "B",
+  "rinkodara": false
+}

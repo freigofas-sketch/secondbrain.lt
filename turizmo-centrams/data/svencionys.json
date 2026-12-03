@@ -1,0 +1,246 @@
+{
+  "klientas": "svencionys",
+  "rodomas_vardas": "Švenčionių verslo ir turizmo informacijos centras",
+  "svetaine": "https://infosvencionys.lt/",
+  "patikrinta": "2026-12-03",
+  "objektu_viso": 153,
+  "objektai": [
+    {
+      "pavadinimas": "Kaltanėnų ugdymo ir turizmo centras",
+      "nuoroda": "https://infosvencionys.lt/kaltanenu-ugdymo-ir-turizmo-centras/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37038744368"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Svečių namai Kaltanėnuose „Villa Arjola”",
+      "nuoroda": "https://infosvencionys.lt/sveciu-namai-kaltanenuose-villa-arjola/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37061246031"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Privataus asmens turizmo paslauga (vardas nesaugomas)",
+      "nuoroda": "https://infosvencionys.lt/dariaus-rozickio-kaimo-turizmo-sodyba/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "Nepatikrinta"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Restoranas „Beržuvis”",
+      "nuoroda": "https://infosvencionys.lt/berzuvis-restoranas/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37069810910; +37061700655"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Nalšios muziejus",
+      "nuoroda": "https://infosvencionys.lt/nalsios-muziejus/",
+      "svetaineje": {
+        "darbo_laikas": "Ekspozicijos ir parodos: II–V 07:45–16:45; VI 07:45–15:45; švenčių išvakarėse valanda trumpiau; I ir VII nedirba.",
+        "kaina": "",
+        "telefonas": "+37061607510; +37038751831"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Labanoro regioninio parko lankytojų centras",
+      "nuoroda": "https://infosvencionys.lt/labanoro-regioninio-parko-lankytoju-centras/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37065973078"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Sirvėtos regioninio parko Lankytojų centras",
+      "nuoroda": "https://infosvencionys.lt/sirvetos-regioninio-parko-lankytoju-centras/",
+      "svetaineje": {
+        "darbo_laikas": "I–IV 08:00–17:00; V 08:00–15:45; VI 10:00–16:00 tik sezono metu nuo gegužės iki lapkričio.",
+        "kaina": "",
+        "telefonas": "+37038750131; +37038747524"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Cirkliškio dvaro rūmai",
+      "nuoroda": "https://infosvencionys.lt/cirkliskio-dvaro-rumai/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37068361441"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [],
+      "taikoma": false
+    },
+    {
+      "pavadinimas": "Abejučių ąžuolas",
+      "nuoroda": "https://infosvencionys.lt/abejuciu-azuolas/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "telefonas"
+      ],
+      "taikoma": false
+    },
+    {
+      "pavadinimas": "Švenčionėlių Šv. Edvardo parapija",
+      "nuoroda": "https://infosvencionys.lt/svencioneliu-sv-edvardo-parapija/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37067935699"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [],
+      "taikoma": false
+    },
+    {
+      "pavadinimas": "Adutiškis",
+      "nuoroda": "https://infosvencionys.lt/adutiskis/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "telefonas"
+      ],
+      "taikoma": false
+    }
+  ],
+  "renginiai": [],
+  "duk": [
+    {
+      "klausimas": "Koks pasirinkto objekto darbo laikas šiandien?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Kiek kainuoja apsilankymas pasirinktame objekte?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    }
+  ],
+  "suvestine": {
+    "taikoma": 7,
+    "be_darbo_laiko": 5,
+    "be_kainos": 7,
+    "klasifikuota": 11,
+    "perziureta": 11,
+    "be_telefono": 2,
+    "seni_12men": 0,
+    "atnaujinimo_data_rodoma": false
+  },
+  "katalogas_pilnas": false,
+  "katalogo_pastaba": "Rasta tik dalis katalogo. Nurodytas mažiausias patvirtintas įrašų skaičius.",
+  "grupe": "B",
+  "rinkodara": false
+}

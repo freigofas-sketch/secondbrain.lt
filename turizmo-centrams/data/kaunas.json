@@ -1,0 +1,222 @@
+{
+  "klientas": "kaunas",
+  "rodomas_vardas": "Kaunas IN",
+  "svetaine": "https://kaunasin.lt/",
+  "patikrinta": "2026-12-03",
+  "objektu_viso": 581,
+  "objektai": [
+    {
+      "pavadinimas": "A. Žmuidzinavičiaus kūrinių ir rinkinių muziejus (velnių ekspozicija)",
+      "nuoroda": "https://kaunasin.lt/ka-veikti/a-zmuidzinaviciaus-kuriniu-ir-rinkiniu-muziejus-velniu-ekspozicija/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "darbo_laikas",
+        "reiksme": "Nuo 2026 m. gruodžio 1 d. laikinai uždaryta dėl ekspozicijų atnaujinimo darbų.",
+        "saltinis": "https://ciurlionis.lt/kontaktai/",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina",
+        "telefonas"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Kauno miesto muziejaus J. Gruodžio skyrius",
+      "nuoroda": "https://kaunasin.lt/ka-pamatyti/kauno-miesto-muziejaus-j-gruodzio-skyrius/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "kaina",
+        "reiksme": "Suaugusiojo bilietas – 2 Eur.",
+        "saltinis": "https://kaunomuziejus.lt/susiplanuok-apsilankyma-juozo-gruodzio-namai/",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina",
+        "telefonas"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Vytauto Didžiojo karo muziejus",
+      "nuoroda": "https://kaunasin.lt/ka-pamatyti/vytauto-didziojo-karo-muziejus/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "telefonas",
+        "reiksme": "Muziejaus kasa: +370 37 32 12 48.",
+        "saltinis": "https://www.vdkaromuziejus.lt/kontaktai/",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina",
+        "telefonas"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Nacionalinis M.K. Čiurlionio dailės muziejus",
+      "nuoroda": "https://kaunasin.lt/ka-pamatyti/nacionalinis-m-k-ciurlionio-dailes-muziejus/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina",
+        "telefonas"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "AB „Stumbras“ muziejus",
+      "nuoroda": "https://kaunasin.lt/ka-veikti/ab-stumbras-muziejus/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina",
+        "telefonas"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Amsterdamo mokyklos muziejus",
+      "nuoroda": "https://kaunasin.lt/ka-veikti/amsterdamo-mokyklos-muziejus-ekskursija-kelione-laiku-i-1928-m-kauna/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina",
+        "telefonas"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Art deco muziejus (ekskursija į tarpukario butą “Kelionė laiku”)",
+      "nuoroda": "https://kaunasin.lt/ka-veikti/art-deco-muziejus-ekskursija-i-tarpukario-buta-kelione-laiku/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina",
+        "telefonas"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Buvęs „Tulpės“ kooperatyvo namas",
+      "nuoroda": "https://kaunasin.lt/ka-pamatyti/art-deco-muziejus/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "telefonas"
+      ],
+      "taikoma": false
+    }
+  ],
+  "renginiai": [],
+  "duk": [
+    {
+      "klausimas": "Kokia skelbiama paslaugos kaina: Kauno miesto muziejaus J. Gruodžio skyrius?",
+      "atsakymas": "Suaugusiojo bilietas – 2 Eur.",
+      "saltinis": "https://kaunomuziejus.lt/susiplanuok-apsilankyma-juozo-gruodzio-namai/"
+    },
+    {
+      "klausimas": "Koks viešas kontaktinis telefonas: Vytauto Didžiojo karo muziejus?",
+      "atsakymas": "Muziejaus kasa: +370 37 32 12 48.",
+      "saltinis": "https://www.vdkaromuziejus.lt/kontaktai/"
+    },
+    {
+      "klausimas": "Koks lankymo ar paslaugų teikimo laikas: A. Žmuidzinavičiaus kūrinių ir rinkinių muziejus (velnių ekspozicija)?",
+      "atsakymas": "Nuo 2026 m. gruodžio 1 d. laikinai uždaryta dėl ekspozicijų atnaujinimo darbų.",
+      "saltinis": "https://ciurlionis.lt/kontaktai/"
+    },
+    {
+      "klausimas": "Ar rytoj pasirinktoje vietoje bus laisva automobilio stovėjimo vieta?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Ar sausio 1–2 dienomis viešbutyje yra laisvas šeimos kambarys?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Kur šiandien pavalgyti su vaikais?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    }
+  ],
+  "suvestine": {
+    "be_darbo_laiko": 10,
+    "be_kainos": 10,
+    "seni_12men": 0,
+    "perziureta": 12,
+    "be_telefono": 12,
+    "atnaujinimo_data_rodoma": false,
+    "taikoma": 10,
+    "klasifikuota": 12
+  },
+  "katalogas_pilnas": false,
+  "katalogo_pastaba": "Rasta tik dalis katalogo. Nurodytas mažiausias patvirtintas įrašų skaičius.",
+  "grupe": "B",
+  "rinkodara": false
+}

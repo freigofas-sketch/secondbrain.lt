@@ -1,0 +1,346 @@
+{
+  "klientas": "panevezys",
+  "rodomas_vardas": "Panevėžio plėtros agentūra",
+  "svetaine": "https://www.panevezysnow.lt/",
+  "patikrinta": "2026-12-03",
+  "objektu_viso": 359,
+  "objektai": [
+    {
+      "pavadinimas": "Panevėžio miesto dailės galerija",
+      "nuoroda": "https://www.panevezysnow.lt/irasas-192/lankytini-miesto-objektai/panevezio-miesto-dailes-galerija/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37045584803"
+      },
+      "rasta": {
+        "laukas": "darbo_laikas",
+        "reiksme": "III–V 11:00–19:00; VI–VII 11:00–17:00; I–II nedirba. Švenčių dienomis nedirba, prieš šventes valanda trumpiau.",
+        "saltinis": "https://arspanevezys.lt/paslaugos-ir-kainos/",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Panevėžio kūrybiškumo centras „Prãgiedruliai“",
+      "nuoroda": "https://www.panevezysnow.lt/irasas-192/lankytini-miesto-objektai/panevezio-kurybiskumo-centras-pragiedruliai/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37066483551"
+      },
+      "rasta": {
+        "laukas": "darbo_laikas",
+        "reiksme": "II–V 10:00–18:00; VI 12:00–17:00; VII 12:00–15:00; I nedirba. Vykstant edukacijai dirba iki 20:00.",
+        "saltinis": "https://www.pragiedrek.lt/lt",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Panevėžio kraštotyros muziejus",
+      "nuoroda": "https://www.panevezysnow.lt/irasas-192/lankytini-miesto-objektai/panevezio-krastotyros-muziejus2/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37045454380"
+      },
+      "rasta": {
+        "laukas": "darbo_laikas",
+        "reiksme": "Muziejaus lankymo valandos: II–V 10:00–18:00; VI–VII 11:00–16:00.",
+        "saltinis": "http://www.paneveziomuziejus.lt/lt/paslaugos",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "CONVIVA",
+      "nuoroda": "https://www.panevezysnow.lt/irasas-192/apgyvendinimas/conviva/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37064035300"
+      },
+      "rasta": {
+        "laukas": "kaina",
+        "reiksme": "Vienvietis kambarys vienam asmeniui – 80 Eur; įskaičiuoti pusryčiai, stovėjimas, belaidis internetas ir PVM.",
+        "saltinis": "https://conviva.lt/kainos/",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "ARTIHOST",
+      "nuoroda": "https://www.panevezysnow.lt/irasas-192/apgyvendinimas/artihost/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37062258334"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "ROMANTIC",
+      "nuoroda": "https://www.panevezysnow.lt/irasas-192/apgyvendinimas/romantic/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37061616170"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "SMĖLYNĖ ",
+      "nuoroda": "https://www.panevezysnow.lt/irasas-192/apgyvendinimas/smelyne/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37061885277"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "ETNO DVARAS",
+      "nuoroda": "https://www.panevezysnow.lt/irasas-192/maistas-ir-gerimai/etno-dvaras/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37061241191; +37064037533"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "GRILL LONDON",
+      "nuoroda": "https://www.panevezysnow.lt/irasas-192/maistas-ir-gerimai/grill-london/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37063000047"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Stasys Museum",
+      "nuoroda": "https://www.panevezysnow.lt/irasas-192/lankytini-miesto-objektai/stasys-museum/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "kaina",
+        "reiksme": "Standartinis lankytojo bilietas – 8 Eur.",
+        "saltinis": "https://stasysmuseum.com/lankytojams/",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "telefonas"
+      ],
+      "taikoma": false
+    },
+    {
+      "pavadinimas": "Aukštaitijos siaurasis geležinkelis",
+      "nuoroda": "https://www.panevezysnow.lt/irasas-192/lankytini-miesto-objektai/aukstaitijos-siaurasis-gelezinkelis3/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37061226140"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [],
+      "taikoma": false
+    },
+    {
+      "pavadinimas": "Panevėžio gamtos mokykla",
+      "nuoroda": "https://www.panevezysnow.lt/irasas-192/lankytini-miesto-objektai/gamtos-mokykla/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37045577521"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [],
+      "taikoma": false
+    }
+  ],
+  "renginiai": [
+    {
+      "pavadinimas": "Dviejų dalių teatrinis blefas „Volponė“",
+      "data": "2026-12-04",
+      "vieta": "Juozo Miltinio dramos teatras, Laisvės a. 5",
+      "saltinis": "https://renginiai.panevezysnow.lt/renginys/dvieju-daliu-teatrinis-blefas-volpone-rez-a-giniotis/20261204/",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "Romano „Be palaiminimo“ pristatymas",
+      "data": "2026-12-04",
+      "vieta": "Linkėjimų ateljė, Beržų g. 54, Panevėžys",
+      "saltinis": "https://renginiai.panevezysnow.lt/renginys/romano-be-palaiminimo-pristatymas/20261204/",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "Šventinės dūzgės: „Kalėdos DJ ritmu“",
+      "data": "2026-12-04",
+      "vieta": "Laisvės aikštė, Panevėžys",
+      "saltinis": "https://renginiai.panevezysnow.lt/renginys/sventines-duzges/20261204/",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "Ekskursija po parodą „Nuo archyvų iki altorių: Panevėžio vyskupijai – 100“",
+      "data": "2026-12-05",
+      "vieta": "Panevėžio miesto dailės galerija, Respublikos g. 3",
+      "saltinis": "https://renginiai.panevezysnow.lt/renginys/ekskursija-po-paroda-nuo-archyvu-iki-altoriu-panevezio-vyskupijai-100/20261205/",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "Kalėdinis POP-UP",
+      "data": "2026-12-05",
+      "vieta": "Panevėžio muzikinis teatras, Nepriklausomybės a. 8",
+      "saltinis": "https://renginiai.panevezysnow.lt/renginys/kaledinis-pop-up/20261205/",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "Panevėžio pramonės ekspozicija | parodos lankymas su gidu",
+      "data": "2026-12-05",
+      "vieta": "Panevėžio cukraus fabriko administracinis pastatas, Įmonių g. 22",
+      "saltinis": "https://renginiai.panevezysnow.lt/renginys/panevezio-pramones-ekspozicija-parodos-lankymas-su-gidu-2/20261205/",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "Panevėžio rajono Kalėdų eglutės įžiebimas Dembavoje",
+      "data": "2026-12-05",
+      "vieta": "Guobų g. 1A, Dembava",
+      "saltinis": "https://renginiai.panevezysnow.lt/renginys/panevezio-rajono-kaledu-eglutes-iziebimas-dembavoje/20261205/",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "Šventinis koncertas „Pasitinkant Kalėdas“",
+      "data": "2026-12-05",
+      "vieta": "Panevėžio apskrities viešosios bibliotekos konferencijų salė, Respublikos g. 14",
+      "saltinis": "https://www.pavb.lt/2026/11/muzikos-myletojai-laukiami-sventiniame-koncerte/",
+      "yra_svetaineje": true
+    }
+  ],
+  "duk": [
+    {
+      "klausimas": "Kiek kainuoja standartinis Stasys Museum bilietas?",
+      "atsakymas": "Standartinis lankytojo bilietas – 8 Eur.",
+      "saltinis": "https://stasysmuseum.com/lankytojams/"
+    },
+    {
+      "klausimas": "Kada dirba Panevėžio miesto dailės galerija?",
+      "atsakymas": "III–V 11:00–19:00; VI–VII 11:00–17:00; I–II nedirba. Švenčių dienomis nedirba, prieš šventes valanda trumpiau.",
+      "saltinis": "https://arspanevezys.lt/paslaugos-ir-kainos/"
+    },
+    {
+      "klausimas": "Koks artimiausias renginys gruodžio 4–6 dienomis?",
+      "atsakymas": "2026-12-05: Kalėdinis POP-UP. Vieta: Panevėžio muzikinis teatras, Nepriklausomybės a. 8.",
+      "saltinis": "https://renginiai.panevezysnow.lt/renginys/kaledinis-pop-up/20261205/"
+    },
+    {
+      "klausimas": "Kur šiandien pavalgyti su vaikais, kad būtų laisvas staliukas ir žaidimų kampelis?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Ar „Conviva“ viešbučio kaina apima automobilio stovėjimą?",
+      "atsakymas": "Taip, pagal viešbučio kainoraštį automobilio stovėjimas aikštelėje įskaičiuotas į kambario kainą.",
+      "saltinis": "https://conviva.lt/kainos/"
+    },
+    {
+      "klausimas": "Ar pasirinktas viešbutis turi laisvą šeimos kambarį sausio 1–2 dienomis?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    }
+  ],
+  "suvestine": {
+    "be_darbo_laiko": 77,
+    "be_kainos": 78,
+    "seni_12men": 0,
+    "perziureta": 120,
+    "be_telefono": 26,
+    "atnaujinimo_data_rodoma": false,
+    "taikoma": 78,
+    "klasifikuota": 120
+  },
+  "katalogas_pilnas": true,
+  "katalogo_pastaba": "",
+  "grupe": "A",
+  "rinkodara": false
+}

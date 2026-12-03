@@ -1,0 +1,240 @@
+{
+  "klientas": "silale",
+  "rodomas_vardas": "Šilalės turizmo informacijos centras",
+  "svetaine": "https://visitsilale.lt/",
+  "patikrinta": "2026-12-03",
+  "objektu_viso": 135,
+  "objektai": [
+    {
+      "pavadinimas": "Dalios Grinkevičiūtės namas – muziejus",
+      "nuoroda": "https://visitsilale.lt/tic-zemelapis/?o=29382",
+      "svetaineje": {
+        "darbo_laikas": "Nepatikrinta",
+        "kaina": "Nepatikrinta",
+        "telefonas": "Nepatikrinta"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Dionizo Poškos Baublių muziejus",
+      "nuoroda": "https://visitsilale.lt/tic-zemelapis/?o=29041",
+      "svetaineje": {
+        "darbo_laikas": "Nepatikrinta",
+        "kaina": "Nepatikrinta",
+        "telefonas": "Nepatikrinta"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Aleksandro Stulginskio gimtinė ir parkas",
+      "nuoroda": "https://visitsilale.lt/tic-zemelapis/?o=29203",
+      "svetaineje": {
+        "darbo_laikas": "Nepatikrinta",
+        "kaina": "Nepatikrinta",
+        "telefonas": "Nepatikrinta"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [],
+      "taikoma": false
+    },
+    {
+      "pavadinimas": "Aukštagirės apžvalgos bokštas",
+      "nuoroda": "https://visitsilale.lt/tic-zemelapis/?o=29065",
+      "svetaineje": {
+        "darbo_laikas": "Nepatikrinta",
+        "kaina": "Nepatikrinta",
+        "telefonas": "Nepatikrinta"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [],
+      "taikoma": false
+    },
+    {
+      "pavadinimas": "Aukštagirės pažintinis pėsčiųjų – dviratininkų takas",
+      "nuoroda": "https://visitsilale.lt/tic-zemelapis/?o=29349",
+      "svetaineje": {
+        "darbo_laikas": "Nepatikrinta",
+        "kaina": "Nepatikrinta",
+        "telefonas": "Nepatikrinta"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [],
+      "taikoma": false
+    },
+    {
+      "pavadinimas": "Bendruomenių parkas",
+      "nuoroda": "https://visitsilale.lt/tic-zemelapis/?o=29108",
+      "svetaineje": {
+        "darbo_laikas": "Nepatikrinta",
+        "kaina": "Nepatikrinta",
+        "telefonas": "Nepatikrinta"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [],
+      "taikoma": false
+    },
+    {
+      "pavadinimas": "Bilionių piliakalnis",
+      "nuoroda": "https://visitsilale.lt/tic-zemelapis/?o=29062",
+      "svetaineje": {
+        "darbo_laikas": "Nepatikrinta",
+        "kaina": "Nepatikrinta",
+        "telefonas": "Nepatikrinta"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [],
+      "taikoma": false
+    },
+    {
+      "pavadinimas": "Biržų Lauko piliakalnis",
+      "nuoroda": "https://visitsilale.lt/tic-zemelapis/?o=29266",
+      "svetaineje": {
+        "darbo_laikas": "Nepatikrinta",
+        "kaina": "Nepatikrinta",
+        "telefonas": "Nepatikrinta"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [],
+      "taikoma": false
+    },
+    {
+      "pavadinimas": "Burbiškių piliakalnis (Paršpilis)",
+      "nuoroda": "https://visitsilale.lt/tic-zemelapis/?o=29269",
+      "svetaineje": {
+        "darbo_laikas": "Nepatikrinta",
+        "kaina": "Nepatikrinta",
+        "telefonas": "Nepatikrinta"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [],
+      "taikoma": false
+    },
+    {
+      "pavadinimas": "Dapkiškės piliakalnis",
+      "nuoroda": "https://visitsilale.lt/tic-zemelapis/?o=29273",
+      "svetaineje": {
+        "darbo_laikas": "Nepatikrinta",
+        "kaina": "Nepatikrinta",
+        "telefonas": "Nepatikrinta"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [],
+      "taikoma": false
+    },
+    {
+      "pavadinimas": "Didkiemio Šv. Angelų Sargų bažnyčia",
+      "nuoroda": "https://visitsilale.lt/tic-zemelapis/?o=29138",
+      "svetaineje": {
+        "darbo_laikas": "Nepatikrinta",
+        "kaina": "Nepatikrinta",
+        "telefonas": "Nepatikrinta"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [],
+      "taikoma": false
+    },
+    {
+      "pavadinimas": "Dungeriukų piliakalnis",
+      "nuoroda": "https://visitsilale.lt/tic-zemelapis/?o=29277",
+      "svetaineje": {
+        "darbo_laikas": "Nepatikrinta",
+        "kaina": "Nepatikrinta",
+        "telefonas": "Nepatikrinta"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [],
+      "taikoma": false
+    }
+  ],
+  "renginiai": [],
+  "duk": [
+    {
+      "klausimas": "Koks pasirinkto objekto darbo laikas šiandien?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Kiek kainuoja apsilankymas pasirinktame objekte?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    }
+  ],
+  "suvestine": {
+    "taikoma": 2,
+    "be_darbo_laiko": 0,
+    "be_kainos": 0,
+    "klasifikuota": 12,
+    "perziureta": 12,
+    "be_telefono": 0,
+    "seni_12men": 0,
+    "atnaujinimo_data_rodoma": false
+  },
+  "katalogas_pilnas": false,
+  "katalogo_pastaba": "Rasta tik dalis katalogo. Nurodytas mažiausias patvirtintas įrašų skaičius. Nepatikrinti laukai neįtraukti į trūkumus: darbo laikas 2, kaina 2. Nulis nepatvirtina duomenų pilnumo.",
+  "grupe": "B",
+  "rinkodara": false
+}

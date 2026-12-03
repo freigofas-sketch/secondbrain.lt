@@ -1,0 +1,214 @@
+{
+  "klientas": "joniskis",
+  "rodomas_vardas": "Joniškio turizmo ir verslo informacijos centras",
+  "svetaine": "https://www.visitjoniskis.lt/",
+  "patikrinta": "2026-12-03",
+  "objektu_viso": 106,
+  "objektai": [
+    {
+      "pavadinimas": "3* kempingas Dolce Vita Žagarėje",
+      "nuoroda": "https://www.visitjoniskis.lt/3-kempingas-dolce-vita-zagareje/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37063757518"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Restoranas „Audruvis“",
+      "nuoroda": "https://www.visitjoniskis.lt/audruvis/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37061626951"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Kaimo turizmo sodyba „Ąžuolynas“",
+      "nuoroda": "https://www.visitjoniskis.lt/azuolynas/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37069836103; +37069836137"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Joniškio istorijos ir kultūros muziejus",
+      "nuoroda": "https://www.visitjoniskis.lt/joniskio-istorijos-ir-kulturos-muziejus-3/",
+      "svetaineje": {
+        "darbo_laikas": "I–IV 8:00–18:00; V 8:00–16:45; VI 10:00–16:00; VII poilsio diena. Pietų pertrauka 12:00–12:45; prieš valstybines šventes valanda trumpiau.",
+        "kaina": "",
+        "telefonas": "+37067717284"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Joniškio krepšinio muziejus",
+      "nuoroda": "https://www.visitjoniskis.lt/joniskio-krepsinio-muziejus/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37061289986"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Joniškio stalo teniso muziejus",
+      "nuoroda": "https://www.visitjoniskis.lt/joniskio-stalo-teniso-muziejus-2/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37068259549"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Laumės sodyba",
+      "nuoroda": "https://www.visitjoniskis.lt/laumes-sodyba/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37068230047"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Didžiosios Daunoravos dvaras",
+      "nuoroda": "https://www.visitjoniskis.lt/didziosios-daunoravos-dvaras-2/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "telefonas"
+      ],
+      "taikoma": false
+    }
+  ],
+  "renginiai": [],
+  "duk": [
+    {
+      "klausimas": "Ar rytoj pasirinktoje vietoje bus laisva automobilio stovėjimo vieta?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Ar sausio 1–2 dienomis viešbutyje yra laisvas šeimos kambarys?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Kur šiandien pavalgyti su vaikais?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Ar pasirinktas objektas visiškai pritaikytas vežimėliui?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Kuris restoranas dabar priimtų dešimties žmonių grupę?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Ar galima atvykti su augintiniu?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    }
+  ],
+  "suvestine": {
+    "be_darbo_laiko": 10,
+    "be_kainos": 11,
+    "seni_12men": 0,
+    "perziureta": 12,
+    "be_telefono": 2,
+    "atnaujinimo_data_rodoma": false,
+    "taikoma": 11,
+    "klasifikuota": 12
+  },
+  "katalogas_pilnas": false,
+  "katalogo_pastaba": "Rasta tik dalis katalogo. Nurodytas mažiausias patvirtintas įrašų skaičius.",
+  "grupe": "B",
+  "rinkodara": false
+}

@@ -1,0 +1,350 @@
+{
+  "klientas": "kretinga",
+  "rodomas_vardas": "Kretingos rajono turizmo informacijos centras",
+  "svetaine": "https://aplankykkretinga.lt/",
+  "patikrinta": "2026-12-03",
+  "objektu_viso": 487,
+  "objektai": [
+    {
+      "pavadinimas": "Orvidų sodyba – muziejus",
+      "nuoroda": "https://aplankykkretinga.lt/ka-veikti/lankytinos-vietos/orvidu-sodyba-muziejus/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "Suaugusiajam 6 Eur; studentams ir žmonėms su negalia 4 Eur; moksleiviams 3 Eur.",
+        "telefonas": "+37061328624; +37068816207"
+      },
+      "rasta": {
+        "laukas": "darbo_laikas",
+        "reiksme": "Gruodį nedirba.",
+        "saltinis": "https://www.orvidusodyba.lt/muziejus/",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "darbo_laikas"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Poilsio ir sveikatingumo kompleksas „Atostogų parkas“",
+      "nuoroda": "https://aplankykkretinga.lt/kur-apsistoti/atostogu-parkas/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37060085222"
+      },
+      "rasta": {
+        "laukas": "darbo_laikas",
+        "reiksme": "Apgyvendinimas: atvykimas nuo 15:00, išvykimas iki 12:00.",
+        "saltinis": "https://atostoguparkas.lt/svecio-atmintine/",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Kretingos muziejus su Žiemos sodu",
+      "nuoroda": "https://aplankykkretinga.lt/ka-veikti/lankytinos-vietos/kretingos-muziejus-su-ziemos-sodu/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37068206702"
+      },
+      "rasta": {
+        "laukas": "kaina",
+        "reiksme": "Kompleksinis muziejaus ekspozicijų ir Žiemos sodo bilietas suaugusiajam – 8 Eur.",
+        "saltinis": "https://www.kretingosmuziejus.lt/lt/paslaugos/mokamos-paslaugos/",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Japoniškas sodas",
+      "nuoroda": "https://aplankykkretinga.lt/ka-veikti/lankytinos-vietos/japoniskas-sodas/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37061618530"
+      },
+      "rasta": {
+        "laukas": "kaina",
+        "reiksme": "Apsilankymas suaugusiajam – 14 Eur.",
+        "saltinis": "https://japangarden.lt/kontaktai/",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Greitojo maisto užkandinė „Hesburger”",
+      "nuoroda": "https://aplankykkretinga.lt/kur-pavalgyti/hesburger/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "telefonas",
+        "reiksme": "+37061958552",
+        "saltinis": "https://www.hesburger.lt/restoranai?tid=1541",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina",
+        "telefonas"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Baltų mitologijos parkas",
+      "nuoroda": "https://aplankykkretinga.lt/ka-veikti/lankytinos-vietos/baltu-mitologijos-parkas-n/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "Suaugusiajam 5 Eur; vaikams ir lengvatų gavėjams 2 Eur; iki 7 m. nemokamai.",
+        "telefonas": "+37062510846"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Salantų regioninio parko lankytojų centras",
+      "nuoroda": "https://aplankykkretinga.lt/ka-veikti/lankytinos-vietos/salantu-regioninio-parko-lankytoju-centras/",
+      "svetaineje": {
+        "darbo_laikas": "II–V 9:00–18:00; VI 10:00–15:00.",
+        "kaina": "",
+        "telefonas": "+37068677279"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Kavinė „Vienkiemis“",
+      "nuoroda": "https://aplankykkretinga.lt/kur-pavalgyti/kavine-vienkiemis/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37044578425; +37068569549"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Restobaras „Smagratis“",
+      "nuoroda": "https://aplankykkretinga.lt/kur-pavalgyti/restobaras-smagratis/",
+      "svetaineje": {
+        "darbo_laikas": "I–VII 10:00–24:00.",
+        "kaina": "",
+        "telefonas": "+37044576257"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Poilsio ir pramogų kompleksas „HBH”",
+      "nuoroda": "https://aplankykkretinga.lt/kur-pavalgyti/hbh-poilsio-ir-pramogu-kompleksas/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37065537777"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Motelis „Smagratis”",
+      "nuoroda": "https://aplankykkretinga.lt/kur-apsistoti/motelis-smagratis/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37044576257; +37065799157"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Kaimo turizmo sodyba „Vienkiemis“",
+      "nuoroda": "https://aplankykkretinga.lt/kur-apsistoti/kaimo-turizmo-sodyba-vienkiemis/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37044578425; +37068669549"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    }
+  ],
+  "renginiai": [
+    {
+      "pavadinimas": "Kalėdinių vainikų kūrybinės dirbtuvės",
+      "data": "2026-12-04",
+      "vieta": "Kretingos muziejus",
+      "saltinis": "https://aplankykkretinga.lt/ka-veikti/renginiai/nuo-lapkricio-20-d-kalediniu-vainiku-kurybines-dirbtuves/",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "„Kai vaškas virsta Kalėdų šviesa“: bičių vaško žvakių dirbtuvės",
+      "data": "2026-12-06",
+      "vieta": "Kretingos rajono kultūros centras",
+      "saltinis": "https://www.kretingarkc.lt/renginys/kai-vaskas-virsta-kaledu-sviesa-naturalaus-biciu-vasko-zvakiu-gaminimo-dirbtuves-2026-12-06",
+      "yra_svetaineje": false
+    },
+    {
+      "pavadinimas": "Spektaklis „Vienas ir kiti“",
+      "data": "2026-12-07",
+      "vieta": "Kretingos rajono kultūros centras („Atžalyno“ studija)",
+      "saltinis": "https://www.kretingarkc.lt/renginys/egidijaus-radziaus-teatro-spektaklis-antanas-skema-vienas-ir-kiti-2025-11-27-2",
+      "yra_svetaineje": false
+    },
+    {
+      "pavadinimas": "Interaktyvi fotografijų paroda „MAGIC“",
+      "data": "2026-12-10",
+      "vieta": "Kretingos muziejaus Žiemos sodo galerija",
+      "saltinis": "https://aplankykkretinga.lt/ka-veikti/renginiai/nuo-gruodzio-10-d-interaktyvi-fotografiju-paroda-magic/",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "Naujo albumo pristatymo koncertas",
+      "data": "2026-12-18",
+      "vieta": "Kretingos rajono kultūros centras (Didžioji salė)",
+      "saltinis": "https://www.kretingarkc.lt/renginys/merunas-naujo-albumo-pristatymas-2026-12-18",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "DOMINO teatro komedija „Vyrai pagal skelbimą“",
+      "data": "2026-12-19",
+      "vieta": "Kretingos rajono kultūros centras",
+      "saltinis": "https://aplankykkretinga.lt/ka-veikti/renginiai/gruodzio-19-d-domino-teatras-komedija-vyrai-pagal-skelbima/",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "„Kakė Makė ir didžiausias lobis“",
+      "data": "2026-12-27",
+      "vieta": "Kretingos rajono kultūros centras (Didžioji salė)",
+      "saltinis": "https://www.kretingarkc.lt/renginys/kake-make-ir-didziausias-lobis-2026-12-27",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "Naujametinis Štrauso muzikos sūkurys",
+      "data": "2026-12-31",
+      "vieta": "Kretingos rajono kultūros centras (Didžioji salė)",
+      "saltinis": "https://www.kretingarkc.lt/renginys/naujametinis-strauso-muzikos-sukurys-2026-12-31",
+      "yra_svetaineje": true
+    }
+  ],
+  "duk": [
+    {
+      "klausimas": "Kiek kainuoja kompleksinis Kretingos muziejaus bilietas suaugusiajam?",
+      "atsakymas": "Kompleksinis muziejaus ekspozicijų ir Žiemos sodo bilietas suaugusiajam – 8 Eur.",
+      "saltinis": "https://www.kretingosmuziejus.lt/lt/paslaugos/mokamos-paslaugos/"
+    },
+    {
+      "klausimas": "Kiek kainuoja apsilankymas Japoniškame sode suaugusiajam?",
+      "atsakymas": "Apsilankymas suaugusiajam – 14 Eur.",
+      "saltinis": "https://japangarden.lt/kontaktai/"
+    },
+    {
+      "klausimas": "Koks artimiausias renginys gruodžio 4–6 dienomis?",
+      "atsakymas": "2026-12-04: Kalėdinių vainikų kūrybinės dirbtuvės. Vieta: Kretingos muziejus.",
+      "saltinis": "https://aplankykkretinga.lt/ka-veikti/renginiai/nuo-lapkricio-20-d-kalediniu-vainiku-kurybines-dirbtuves/"
+    },
+    {
+      "klausimas": "Kokią vietą galima aplankyti nemokamai?",
+      "atsakymas": "Pastauninko parkas: TIC nurodo nemokamą lankymą ir darbo laiką „visada“.",
+      "saltinis": "https://aplankykkretinga.lt/ka-veikti/lankytinos-vietos/pastauninko-parkas-2/"
+    },
+    {
+      "klausimas": "Ar prie pasirinkto objekto dabar yra laisva nemokama automobilio stovėjimo vieta?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Ar pasirinktas viešbutis turi laisvą šeimos kambarį sausio 1–2 dienomis?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    }
+  ],
+  "suvestine": {
+    "be_darbo_laiko": 51,
+    "be_kainos": 40,
+    "seni_12men": 0,
+    "perziureta": 119,
+    "be_telefono": 60,
+    "atnaujinimo_data_rodoma": false,
+    "taikoma": 56,
+    "klasifikuota": 119
+  },
+  "grupe": "B",
+  "rinkodara": false,
+  "katalogas_pilnas": true,
+  "katalogo_pastaba": "Kataloge 487 įrašai, peržiūrėta 119 iš 120 atrinktų: vienas puslapis neatsivėrė. Atskiri paslaugų įrašai nėra atskiri pastatai. Imtis neatspindi viso katalogo trūkumų."
+}

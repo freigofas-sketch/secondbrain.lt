@@ -1,0 +1,237 @@
+{
+  "klientas": "siauliu-r",
+  "rodomas_vardas": "Šiaulių rajono turizmo ir verslo informacijos centras",
+  "svetaine": "https://www.siauliurajonas.lt/",
+  "patikrinta": "2026-12-03",
+  "objektu_viso": 313,
+  "objektai": [
+    {
+      "pavadinimas": "Žirgynas – jojimo mokykla „Girniukas“ Kurtuvėnuose",
+      "nuoroda": "https://www.siauliurajonas.lt/pramogos-ka-veikti/jojimo-mokykla-girniukas-kurtuvenu-dvaro-zirgyne/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37064033444; +37068230745"
+      },
+      "rasta": {
+        "laukas": "darbo_laikas",
+        "reiksme": "III–VII 12:00–17:00.",
+        "saltinis": "https://girniukas.lt/kontaktai/",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Kurtuvėnų regioninio parko lankytojų centras su ekspozicija „Kraštovaizdžio įvairovė\"",
+      "nuoroda": "https://www.siauliurajonas.lt/lankytinos-vietos/kurtuvenu-regioninio-parko-lankytoju-centras-su-ekspozicija-krastovaizdzio-ivairove/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37061829964"
+      },
+      "rasta": {
+        "laukas": "darbo_laikas",
+        "reiksme": "Spalio–kovo mėn.: II–V 8:00–17:00; VI 10:00–15:00. I, VII ir valstybinių švenčių dienomis nedirba.",
+        "saltinis": "https://zemaitijosstd.lrv.lt/lt/veiklos-sritys/lankytoju-centrai/kurtuvenu-regioninio-parko-lankytoju-centras-ir-jautmalkes-gamtos-mokykla/",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Hesburger Kuršėnai Drive In",
+      "nuoroda": "https://www.siauliurajonas.lt/maistas/hesburger-kursenai-drive-in/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37068045588"
+      },
+      "rasta": {
+        "laukas": "darbo_laikas",
+        "reiksme": "Kasdien 9:00–22:00.",
+        "saltinis": "https://www.hesburger.lt/restoranai?tid=1554",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Grafo Zubovo",
+      "nuoroda": "https://www.siauliurajonas.lt/apgyvendinimas/grafo-zubovo-viesbutis-restoranas/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37068688555"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Meškių dvarkiemis",
+      "nuoroda": "https://www.siauliurajonas.lt/maistas/meskiu-dvarkiemis/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37041552575; +37068534431"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Alaus degustacija „Bubių dvaro“ bravore",
+      "nuoroda": "https://www.siauliurajonas.lt/pramogos-ka-veikti/alaus-degustacija-bubiu-dvaro-bravore/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37063194444"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Baltų dievų skulptūrų muziejus",
+      "nuoroda": "https://www.siauliurajonas.lt/lankytinos-vietos/baltu-dievu-skulpturu-muziejus/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37061133333"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Aleksandrijos dvaro sodybos fragmentai",
+      "nuoroda": "https://www.siauliurajonas.lt/lankytinos-vietos/aleksandrijos-dvaro-sodybos-fragmentai/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "telefonas"
+      ],
+      "taikoma": false
+    }
+  ],
+  "renginiai": [
+    {
+      "pavadinimas": "Koncertas “TEBŪNIE ŠVIESA” advento akordas Kairiuose",
+      "data": "2026-12-05",
+      "saltinis": "https://www.siauliurajonas.lt/renginys/koncertas-tebunie-sviesa-advento-akordas-kairiuose/20261205/",
+      "vieta": "Kairiai Plento g. 2, Kairiai",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "Nijolė Narmontaitė ir Arnas Švilpauskas „MADINGA PORA“",
+      "data": "2026-12-05",
+      "saltinis": "https://www.siauliurajonas.lt/renginys/nijole-narmontaite-ir-arnas-svilpauskas-madinga-pora-1/20261205/",
+      "vieta": "Kuršėnai Kuršėnai",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "Gerumo žygis BUBIUOSE 12.27",
+      "data": "2026-12-27",
+      "saltinis": "https://www.siauliurajonas.lt/renginys/gerumo-zygis-bubiuose-12-27/20261227/",
+      "vieta": "Bubiai Bubiai, Šiaulių r. sav., Lithuania",
+      "yra_svetaineje": true
+    }
+  ],
+  "duk": [
+    {
+      "klausimas": "Kada galima apsilankyti: Žirgynas – jojimo mokykla „Girniukas“ Kurtuvėnuose?",
+      "atsakymas": "III–VII 12:00–17:00.",
+      "saltinis": "https://girniukas.lt/kontaktai/"
+    },
+    {
+      "klausimas": "Kada galima apsilankyti: Kurtuvėnų regioninio parko lankytojų centras su ekspozicija „Kraštovaizdžio įvairovė\"?",
+      "atsakymas": "Spalio–kovo mėn.: II–V 8:00–17:00; VI 10:00–15:00. I, VII ir valstybinių švenčių dienomis nedirba.",
+      "saltinis": "https://zemaitijosstd.lrv.lt/lt/veiklos-sritys/lankytoju-centrai/kurtuvenu-regioninio-parko-lankytoju-centras-ir-jautmalkes-gamtos-mokykla/"
+    },
+    {
+      "klausimas": "Kada galima apsilankyti: Hesburger Kuršėnai Drive In?",
+      "atsakymas": "Kasdien 9:00–22:00.",
+      "saltinis": "https://www.hesburger.lt/restoranai?tid=1554"
+    },
+    {
+      "klausimas": "Kur pavalgyti su vaikais ir rasti vaikų meniu?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Kur netoli pasirinkto objekto nemokamai palikti automobilį?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Ar galima aplankyti objektus su šunimi?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    }
+  ],
+  "suvestine": {
+    "be_darbo_laiko": 9,
+    "be_kainos": 10,
+    "seni_12men": 0,
+    "perziureta": 11,
+    "be_telefono": 1,
+    "atnaujinimo_data_rodoma": false,
+    "taikoma": 10,
+    "klasifikuota": 11
+  },
+  "katalogas_pilnas": false,
+  "katalogo_pastaba": "Rasta tik dalis katalogo. Nurodytas mažiausias patvirtintas įrašų skaičius.",
+  "grupe": "A",
+  "rinkodara": true
+}

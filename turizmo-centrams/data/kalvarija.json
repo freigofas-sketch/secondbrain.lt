@@ -1,0 +1,275 @@
+{
+  "klientas": "kalvarija",
+  "rodomas_vardas": "Kalvarijos krašto muziejus / Informacijos centras",
+  "svetaine": "https://kalvarijosmuziejus.lt/",
+  "patikrinta": "2026-12-03",
+  "objektu_viso": 59,
+  "katalogas_pilnas": false,
+  "katalogo_pastaba": "Rasta tik dalis katalogo. Nurodytas mažiausias patvirtintas įrašų skaičius.",
+  "objektai": [
+    {
+      "pavadinimas": "Alma B&B",
+      "nuoroda": "https://kalvarijosmuziejus.lt/objektas/alma-b-b",
+      "svetaineje": {
+        "darbo_laikas": "Įsiregistravimas (7:00 - 11:00) išsiregistravimas (16:00 - 23:00)",
+        "kaina": "Derinama su šeimininkais",
+        "telefonas": "+37069834230"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Arklių pašto stoties kompleksas",
+      "nuoroda": "https://kalvarijosmuziejus.lt/objektas/arkliu-pasto-stoties-kompleksas",
+      "svetaineje": {
+        "darbo_laikas": "Balandžio 1 d. - rugsėjo 30 d.: AN - PN (10:00 - 17:00; pietų pertrauka 12:00 - 13:00) ŠT (9:00 - 13:00) Spalio 1 d. - kovo 31 d.: AN - PN (10:00 - 17:00; pietų pertrauka 12:00 - 13:00)",
+        "kaina": "Suaugusiems 1,00 EUR; su nuolaida (pensininkams, neįgaliesiems, moksleiviams) 0,50 EUR",
+        "telefonas": "+37068585090"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Centro apartamentai",
+      "nuoroda": "https://kalvarijosmuziejus.lt/objektas/centro-apartamentai",
+      "svetaineje": {
+        "darbo_laikas": "Įsiregistravimas (15:00 - 18:00) išsiregistravimas (8:00 - 11:00)",
+        "kaina": "Derinama su šeimininkais",
+        "telefonas": "+37063098303"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Kalvarijos krašto muziejus / Informacijos centras",
+      "nuoroda": "https://kalvarijosmuziejus.lt/objektas/kalvarijos-krasto-muziejus-informacijos-centras",
+      "svetaineje": {
+        "darbo_laikas": "Balandžio 1 d. - rugsėjo 30 d.: AN - PN (10:00 - 17:00; pietų pertrauka 12:00 - 13:00) ŠT (9:00 - 13:00) Spalio 1 d. - kovo 31 d.: AN - PN (10:00 - 17:00; pietų pertrauka 12:00 - 13:00)",
+        "kaina": "Suaugusiems 1,00 EUR; su nuolaida (pensininkams, neįgaliesiems, moksleiviams) 0,50 EUR",
+        "telefonas": "+37068585090"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Paukščių lizdų muziejus",
+      "nuoroda": "https://kalvarijosmuziejus.lt/objektas/pauksciu-lizdu-muziejus",
+      "svetaineje": {
+        "darbo_laikas": "Paukščių lizdų muziejų aplankyti galima tik iš anksto susitarus.",
+        "kaina": "Nemokama",
+        "telefonas": "+37063550257; +37065214848"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Reketijos dvaras",
+      "nuoroda": "https://kalvarijosmuziejus.lt/objektas/reketijos-dvaras",
+      "svetaineje": {
+        "darbo_laikas": "Derinama su šeimininkais",
+        "kaina": "Derinama su šeimininkais",
+        "telefonas": "+37064041444"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Kaimo turizmo sodyba „Jurgežerė“",
+      "nuoroda": "https://kalvarijosmuziejus.lt/objektas/kaimo-turizmo-sodyba-jurgezere",
+      "svetaineje": {
+        "darbo_laikas": "Derinama su šeimininkais",
+        "kaina": "Derinama su šeimininkais",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "telefonas"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Kavinė baras „Centro“",
+      "nuoroda": "https://kalvarijosmuziejus.lt/objektas/kavine-baras-centro",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37063392244"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Kavinė „Imperata“",
+      "nuoroda": "https://kalvarijosmuziejus.lt/objektas/kavine-imperata",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37067656653"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Kavinė „Pas Lapę“",
+      "nuoroda": "https://kalvarijosmuziejus.lt/objektas/kavine-pas-lape",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37064442000"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Evangelikų liuteronų bažnyčia",
+      "nuoroda": "https://kalvarijosmuziejus.lt/objektas/evangeliku-liuteronu-baznycia",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "Nemokama",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "telefonas"
+      ],
+      "taikoma": false
+    },
+    {
+      "pavadinimas": "Kalvarijos sinagogų kompleksas",
+      "nuoroda": "https://kalvarijosmuziejus.lt/objektas/kalvarijos-sinagogu-kompleksas",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "Nemokama",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "telefonas"
+      ],
+      "taikoma": false
+    }
+  ],
+  "renginiai": [],
+  "duk": [
+    {
+      "klausimas": "Kiek kainuoja Kalvarijos krašto muziejaus lankymas?",
+      "atsakymas": "TIC kortelėje suaugusiesiems nurodytas1 Eur, lengvatinis bilietas0,50 Eur.",
+      "saltinis": "https://kalvarijosmuziejus.lt/objektas/kalvarijos-krasto-muziejus-informacijos-centras"
+    },
+    {
+      "klausimas": "Kaip aplankyti Paukščių lizdų muziejų?",
+      "atsakymas": "Reikia iš anksto susitarti. Kontaktai: +37063550257; +37065214848",
+      "saltinis": "https://kalvarijosmuziejus.lt/objektas/pauksciu-lizdu-muziejus"
+    },
+    {
+      "klausimas": "Ar rytoj apartamentuose yra laisvų kambarių?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Ar galima atvykti su augintiniu?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Ar kavinė dabar priimtų dešimties žmonių grupę?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Ar bus laisva automobilio vieta?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    }
+  ],
+  "suvestine": {
+    "perziureta": 12,
+    "be_darbo_laiko": 3,
+    "be_kainos": 3,
+    "be_telefono": 3,
+    "seni_12men": null,
+    "atnaujinimo_data_rodoma": false,
+    "taikoma": 10,
+    "klasifikuota": 12
+  },
+  "grupe": "B",
+  "rinkodara": false
+}

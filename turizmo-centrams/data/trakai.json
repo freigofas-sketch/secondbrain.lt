@@ -1,0 +1,251 @@
+{
+  "klientas": "trakai",
+  "rodomas_vardas": "Trakų turizmo ir verslo informacijos centras",
+  "svetaine": "https://www.trakai-visit.lt/",
+  "patikrinta": "2026-12-03",
+  "objektu_viso": 131,
+  "objektai": [
+    {
+      "pavadinimas": "Trakų Salos pilis",
+      "nuoroda": "https://www.trakai-visit.lt/traku-salos-pilis/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "kaina",
+        "reiksme": "Spalio–kovo mėn. bilietas suaugusiajam – 12 Eur.",
+        "saltinis": "https://trakaimuziejus.lt/lankytojams/kainos/",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina",
+        "telefonas"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "S. Šapšalo karaimų tautos muziejaus ekspozicija",
+      "nuoroda": "https://www.trakai-visit.lt/s-sapsalo-karaimu-tautos-muziejaus-ekspozicija/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "kaina",
+        "reiksme": "Spalio–kovo mėn. bilietas suaugusiajam – 7 Eur.",
+        "saltinis": "https://trakaimuziejus.lt/lankytojams/kainos/",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina",
+        "telefonas"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Pusiasalio pilis",
+      "nuoroda": "https://www.trakai-visit.lt/sakralinio-meno-ekspozicija-2/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37052855297"
+      },
+      "rasta": {
+        "laukas": "kaina",
+        "reiksme": "Pusiasalio pilies lankymas spalio–kovo mėn. suaugusiajam – 8 Eur.",
+        "saltinis": "https://trakaimuziejus.lt/lankytojams/kainos/",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Užutrakio dvaras",
+      "nuoroda": "https://www.trakai-visit.lt/48921/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37060214853"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Boulingas, bilijardas",
+      "nuoroda": "https://www.trakai-visit.lt/boulingas-bilijardas-2/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37067377199"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Kraštotyros muziejus Aukštadvaryje",
+      "nuoroda": "https://www.trakai-visit.lt/krastotyros-muziejus-aukstadvaryje/",
+      "svetaineje": {
+        "darbo_laikas": "I–V 8:30–15:00.",
+        "kaina": "",
+        "telefonas": "+37052865212"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Aukštadvario piliakalnis su gyvenviete",
+      "nuoroda": "https://www.trakai-visit.lt/aukstadvario-piliakalnis-su-gyvenviete/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "telefonas"
+      ],
+      "taikoma": false
+    },
+    {
+      "pavadinimas": "Aukštadvario (Verknės senvagės) šaltinis",
+      "nuoroda": "https://www.trakai-visit.lt/aukstadvario-saltinis/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "telefonas"
+      ],
+      "taikoma": false
+    }
+  ],
+  "renginiai": [
+    {
+      "pavadinimas": "LENTVARIO KALĖDŲ EGLĖS ĮŽIEBIMO ŠVENTĖ",
+      "data": "2026-12-04",
+      "vieta": "Lentvario kultūros centras (Klevų al. 20)",
+      "saltinis": "https://www.trakai-visit.lt/renginys/lentvario-kaledines-egles-iziebimo-svente/",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "KALĖDINIAI ŠEŠTADIENIAI TRAKŲ PUSIASALIO PILYJE",
+      "data": "2026-12-05",
+      "vieta": "Kęstučio g. 4, Trakai",
+      "saltinis": "https://www.trakai-visit.lt/renginys/kalediniai-sestadieniai-traku-pusiasalio-pilyje/",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "Baleto pasaka „Spragtukas“",
+      "data": "2026-12-06",
+      "vieta": "Trakų kultūros ir meno centras",
+      "saltinis": "https://www.trakai-visit.lt/renginys/baleto-pasaka-spraktukas/",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "KALĖDINIŲ ŽAISLIUKŲ GAMYBA. Japoniška kimekomi technika",
+      "data": "2026-12-07",
+      "vieta": "Rykantų universalus daugiafunkcis centras",
+      "saltinis": "https://www.trakai-visit.lt/renginys/kalediniu-zaisliuku-gamyba-japoniska-kimekomi-technika/",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "Linijinių šokių vakaras „Spindinti žiema“",
+      "data": "2026-12-08",
+      "vieta": "Trakų kultūros ir meno centras",
+      "saltinis": "https://www.trakai-visit.lt/renginys/linijiniu-sokiu-vakaras-spindinti-ziema-2/",
+      "yra_svetaineje": true
+    }
+  ],
+  "duk": [
+    {
+      "klausimas": "Kiek kainuoja apsilankymas: Trakų Salos pilis?",
+      "atsakymas": "Spalio–kovo mėn. bilietas suaugusiajam – 12 Eur.",
+      "saltinis": "https://trakaimuziejus.lt/lankytojams/kainos/"
+    },
+    {
+      "klausimas": "Kiek kainuoja apsilankymas: S. Šapšalo karaimų tautos muziejaus ekspozicija?",
+      "atsakymas": "Spalio–kovo mėn. bilietas suaugusiajam – 7 Eur.",
+      "saltinis": "https://trakaimuziejus.lt/lankytojams/kainos/"
+    },
+    {
+      "klausimas": "Kiek kainuoja apsilankymas: Pusiasalio pilis?",
+      "atsakymas": "Pusiasalio pilies lankymas spalio–kovo mėn. suaugusiajam – 8 Eur.",
+      "saltinis": "https://trakaimuziejus.lt/lankytojams/kainos/"
+    },
+    {
+      "klausimas": "Kur pavalgyti su vaikais ir rasti vaikų meniu?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Kur netoli pasirinkto objekto nemokamai palikti automobilį?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Ar galima aplankyti objektus su šunimi?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    }
+  ],
+  "suvestine": {
+    "be_darbo_laiko": 6,
+    "be_kainos": 6,
+    "seni_12men": 0,
+    "perziureta": 11,
+    "be_telefono": 4,
+    "atnaujinimo_data_rodoma": false,
+    "taikoma": 9,
+    "klasifikuota": 11
+  },
+  "katalogas_pilnas": false,
+  "katalogo_pastaba": "Rasta tik dalis katalogo. Nurodytas mažiausias patvirtintas įrašų skaičius.",
+  "grupe": "B",
+  "rinkodara": false
+}

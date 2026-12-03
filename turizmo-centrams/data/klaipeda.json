@@ -1,0 +1,224 @@
+{
+  "klientas": "klaipeda",
+  "rodomas_vardas": "VšĮ „Klaipėdos turizmo informacijos centras“",
+  "svetaine": "https://klaipedon.lt/",
+  "patikrinta": "2026-12-03",
+  "objektu_viso": 266,
+  "objektai": [
+    {
+      "pavadinimas": "Automobilių muziejus „Memel Auto Museum“",
+      "nuoroda": "https://klaipedon.lt/ka-veikti/automobiliu-muziejus-memel-auto-museum/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "darbo_laikas",
+        "reiksme": "12:00–17:00, durys užsidaro 16:00; lankymo dieną reikia pasirinkti muziejaus kalendoriuje.",
+        "saltinis": "https://www.memelautomuseum.lt/bilietai/",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina",
+        "telefonas"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Laivas-muziejus M52 „Sūduvis“",
+      "nuoroda": "https://klaipedon.lt/ka-veikti/laivas-muziejus-m52-suduvis/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "darbo_laikas",
+        "reiksme": "Gruodį laivas-muziejus M52 „Sūduvis“: V–VII 11:00–17:00.",
+        "saltinis": "https://muziejus.lt/lt/node/142",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina",
+        "telefonas"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Lietuvos jūrų muziejus ir delfinariumas",
+      "nuoroda": "https://klaipedon.lt/ka-veikti/lietuvos-juru-muziejus-ir-delfinariumas/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "telefonas",
+        "reiksme": "Lietuvos jūrų muziejaus bendras kontaktas: +370 659 61 497.",
+        "saltinis": "https://muziejus.lt/lt",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina",
+        "telefonas"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Etnografinė žvejo sodyba",
+      "nuoroda": "https://klaipedon.lt/ka-pamatyti/etnografine-zvejo-sodyba/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina",
+        "telefonas"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Gintaro muziejus ir parduotuvė „Amber Queen“",
+      "nuoroda": "https://klaipedon.lt/ka-veikti/gintaro-muziejus-ir-parduotuve-amber-queen/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina",
+        "telefonas"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Kalvystės muziejus",
+      "nuoroda": "https://klaipedon.lt/ka-veikti/kalvystes-muziejus/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina",
+        "telefonas"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Klaipėdos baseinas",
+      "nuoroda": "https://klaipedon.lt/ka-veikti/klaipedos-baseinas/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina",
+        "telefonas"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Klaipėdos pilies muziejus",
+      "nuoroda": "https://klaipedon.lt/ka-veikti/klaipedos-pilies-muziejus/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina",
+        "telefonas"
+      ],
+      "taikoma": true
+    }
+  ],
+  "renginiai": [],
+  "duk": [
+    {
+      "klausimas": "Koks lankymo ar paslaugų teikimo laikas: Automobilių muziejus „Memel Auto Museum“?",
+      "atsakymas": "12:00–17:00, durys užsidaro 16:00; lankymo dieną reikia pasirinkti muziejaus kalendoriuje.",
+      "saltinis": "https://www.memelautomuseum.lt/bilietai/"
+    },
+    {
+      "klausimas": "Koks lankymo ar paslaugų teikimo laikas: Laivas-muziejus M52 „Sūduvis“?",
+      "atsakymas": "Gruodį laivas-muziejus M52 „Sūduvis“: V–VII 11:00–17:00.",
+      "saltinis": "https://muziejus.lt/lt/node/142"
+    },
+    {
+      "klausimas": "Koks viešas kontaktinis telefonas: Lietuvos jūrų muziejus ir delfinariumas?",
+      "atsakymas": "Lietuvos jūrų muziejaus bendras kontaktas: +370 659 61 497.",
+      "saltinis": "https://muziejus.lt/lt"
+    },
+    {
+      "klausimas": "Ar rytoj pasirinktoje vietoje bus laisva automobilio stovėjimo vieta?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Ar sausio 1–2 dienomis viešbutyje yra laisvas šeimos kambarys?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Kur šiandien pavalgyti su vaikais?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    }
+  ],
+  "suvestine": {
+    "be_darbo_laiko": 12,
+    "be_kainos": 12,
+    "seni_12men": 0,
+    "perziureta": 12,
+    "be_telefono": 12,
+    "atnaujinimo_data_rodoma": false,
+    "taikoma": 12,
+    "klasifikuota": 12
+  },
+  "katalogas_pilnas": false,
+  "katalogo_pastaba": "Rasta tik dalis katalogo. Nurodytas mažiausias patvirtintas įrašų skaičius.",
+  "grupe": "B",
+  "rinkodara": false
+}

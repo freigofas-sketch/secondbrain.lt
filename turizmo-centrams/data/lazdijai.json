@@ -1,0 +1,346 @@
+{
+  "klientas": "lazdijai",
+  "rodomas_vardas": "VšĮ „Lazdijų turizmo informacinis centras“",
+  "svetaine": "https://www.lazdijai-turizmas.lt/",
+  "patikrinta": "2026-12-03",
+  "objektu_viso": 401,
+  "objektai": [
+    {
+      "pavadinimas": "Veisiejų dvaro sodybos fragmentai",
+      "nuoroda": "https://www.lazdijai-turizmas.lt/lankytinos-vietos/veisieju-dvaro-sodybos-fragmentai/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37068612701"
+      },
+      "rasta": {
+        "laukas": "darbo_laikas",
+        "reiksme": "Dvaro fligelyje veikiantis lankytojų centras: II–V 8:00–17:00; VI 10:00–15:00. Švenčių dienomis nedirba, prieš šventes valanda trumpiau.",
+        "saltinis": "https://dzukijossuvalkijosstd.lrv.lt/lt/veiklos-sritys/svietimas-ir-viesinimas/lankytoju-centrai/veisieju-regioninio-parko-lankytoju-centras/",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Lazdijų krašto muziejus",
+      "nuoroda": "https://www.lazdijai-turizmas.lt/lankytinos-vietos/lazdiju-krasto-muziejus/",
+      "svetaineje": {
+        "darbo_laikas": "II–V 9:00–17:00; VI 9:00–15:45.",
+        "kaina": "",
+        "telefonas": "+37031852726; +37063330628"
+      },
+      "rasta": {
+        "laukas": "kaina",
+        "reiksme": "Suaugusiojo bilietas – 2 Eur.",
+        "saltinis": "https://lazdijumuziejus.lt/bilietu-kainos-2/",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Veisiejų krašto muziejus",
+      "nuoroda": "https://www.lazdijai-turizmas.lt/lankytinos-vietos/veisieju-krasto-muziejus/",
+      "svetaineje": {
+        "darbo_laikas": "Rugsėjo 1–gegužės 30 d.: I–IV 9:00–17:00, V 9:00–15:45. Birželio 1–rugpjūčio 31 d.: II–V 9:00–17:00, VI 9:00–15:45.",
+        "kaina": "",
+        "telefonas": "+37061595810"
+      },
+      "rasta": {
+        "laukas": "kaina",
+        "reiksme": "Suaugusiojo bilietas – 2 Eur (muziejaus padalinių kainoraštis).",
+        "saltinis": "https://lazdijumuziejus.lt/bilietu-kainos-2/",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Sodyba „Nieda“",
+      "nuoroda": "https://www.lazdijai-turizmas.lt/apgyvendinimas/sodyba-nieda/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37061525985"
+      },
+      "rasta": {
+        "laukas": "kaina",
+        "reiksme": "Numerio kaina – nuo 50 iki 100 Eur; kainoraštyje laikotarpis nenurodytas.",
+        "saltinis": "https://www.nieda.lt/kainos/",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Kapčiamiesčio Emilijos Pliaterytės muziejaus edukacinės programos",
+      "nuoroda": "https://www.lazdijai-turizmas.lt/edukacijos/kapciamiescio-emilijos-pliaterytes-muziejaus-edukacines-programos/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37063330102"
+      },
+      "rasta": {
+        "laukas": "kaina",
+        "reiksme": "Muziejaus ir jo padalinių edukacinis užsiėmimas žmogui – 1, 3 arba 5 Eur, priklausomai nuo edukacijos turinio.",
+        "saltinis": "https://lazdijumuziejus.lt/bilietu-kainos-2/",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Sodyba „Mėta“",
+      "nuoroda": "https://www.lazdijai-turizmas.lt/apgyvendinimas/sodyba-meta/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37069878040"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Sodyba „Vytautų dvaras“",
+      "nuoroda": "https://www.lazdijai-turizmas.lt/apgyvendinimas/sodyba-vytautu-dvaras/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37065828294"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Lazdijų picerija",
+      "nuoroda": "https://www.lazdijai-turizmas.lt/maistas/lazdiju-picerija/",
+      "svetaineje": {
+        "darbo_laikas": "I–IV 10:30–22:00; V 10:30–24:00; VI 12:00–24:00; VII 12:00–21:00.",
+        "kaina": "",
+        "telefonas": "+37060141515"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Eldija",
+      "nuoroda": "https://www.lazdijai-turizmas.lt/maistas/eldija/",
+      "svetaineje": {
+        "darbo_laikas": "I–V 11:00–18:00.",
+        "kaina": "",
+        "telefonas": "+37031847113; +37061538636"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Veisiejų apžvalgos bokštas",
+      "nuoroda": "https://www.lazdijai-turizmas.lt/lankytinos-vietos/veisieju-apzvalgos-bokstas/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "telefonas"
+      ],
+      "taikoma": false
+    },
+    {
+      "pavadinimas": "Metelių apžvalgos bokštas",
+      "nuoroda": "https://www.lazdijai-turizmas.lt/lankytinos-vietos/meteliu-apzvalgos-bokstas/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "telefonas"
+      ],
+      "taikoma": false
+    },
+    {
+      "pavadinimas": "Veisiejų sinagoga",
+      "nuoroda": "https://www.lazdijai-turizmas.lt/lankytinos-vietos/veisieju-sinagoga/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "telefonas"
+      ],
+      "taikoma": false
+    }
+  ],
+  "renginiai": [
+    {
+      "pavadinimas": "Advento vakaras, skirtas A. Žmuidzinavičiaus 150-osioms gimimo metinėms paminėti",
+      "data": "2026-12-04",
+      "vieta": "Kučiūnų biblioteka, Vilties g. 4",
+      "saltinis": "https://www.lazdijai-turizmas.lt/renginys/advento-vakaras-skirtas-a-zmuidzinaviciaus-150-osioms-gimimo-metinems-pamineti/20261204/",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "Eglutės įžiebimo šventė „Kalėdinė miesto pasaka“",
+      "data": "2026-12-04",
+      "vieta": "Lazdijų Nepriklausomybės aikštė",
+      "saltinis": "https://www.lazdijai-turizmas.lt/renginys/eglutes-iziebimo-svente-kaledine-miesto-pasaka-1/20261204/",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "Labdaros renginys „Gerumas į širdį“",
+      "data": "2026-12-04",
+      "vieta": "Lazdijų jaunimo centras",
+      "saltinis": "https://www.lazdijai-turizmas.lt/renginys/labdaros-renginys-gerumas-i-sirdi/20261204/",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "Moterų vakarojimo vakaras „Kai moters rankos kuria – gimsta istorija“",
+      "data": "2026-12-04",
+      "vieta": "Etnografinė Prano Dzūko sodyba, Delnickų k. 1A",
+      "saltinis": "https://www.lazdijai-turizmas.lt/renginys/moteru-vakarojimo-vakaras-kai-moters-rankos-kuria-gimsta-istorija/20261204/",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "Tarptautinės savanorių dienos padėkos vakaras „Imant prisipildo rieškučios, duodant – širdis“",
+      "data": "2026-12-04",
+      "vieta": "Veisiejų kultūros namai, Dariaus ir Girėno g. 33",
+      "saltinis": "https://www.lazdijai-turizmas.lt/renginys/tarptautines-savanoriu-dienos-padekos-vakaras-imant-prisipildo-rieskucios-duodant-sirdis/20261204/",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "Kalėdinės eglutės įžiebimo šventė „Spindinčių Kalėdų magija“",
+      "data": "2026-12-05",
+      "vieta": "Krosnos kultūros namai, Alytaus g. 57",
+      "saltinis": "https://www.lazdijai-turizmas.lt/renginys/kaledines-eglutes-iziebimo-svente-spindinciu-kaledu-magija/20261205/",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "Eglutės įžiebimas Metelių miestelio parke",
+      "data": "2026-12-06",
+      "vieta": "Metelių kaimo parkas",
+      "saltinis": "https://www.lazdijai-turizmas.lt/renginys/eglutes-iziebimas-meteliu-miestelio-parke/20261206/",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "Naujųjų metų sutikimas su grupe „Džentelmenai“",
+      "data": "2026-12-31",
+      "vieta": "Lazdijų kultūros centras",
+      "saltinis": "https://www.lazdijukulturoscentras.lt/renginiai/naujuju-metu-sutikimas-su-grupe-dzentelmenai/",
+      "yra_svetaineje": true
+    }
+  ],
+  "duk": [
+    {
+      "klausimas": "Kiek kainuoja Lazdijų krašto muziejaus suaugusiojo bilietas?",
+      "atsakymas": "Suaugusiojo bilietas – 2 Eur.",
+      "saltinis": "https://lazdijumuziejus.lt/bilietu-kainos-2/"
+    },
+    {
+      "klausimas": "Kiek kainuoja Veisiejų krašto muziejaus suaugusiojo bilietas?",
+      "atsakymas": "Suaugusiojo bilietas – 2 Eur (muziejaus padalinių kainoraštis).",
+      "saltinis": "https://lazdijumuziejus.lt/bilietu-kainos-2/"
+    },
+    {
+      "klausimas": "Koks artimiausias renginys gruodžio 4–6 dienomis?",
+      "atsakymas": "2026-12-04: Eglutės įžiebimo šventė „Kalėdinė miesto pasaka“. Vieta: Lazdijų Nepriklausomybės aikštė.",
+      "saltinis": "https://www.lazdijai-turizmas.lt/renginys/eglutes-iziebimo-svente-kaledine-miesto-pasaka-1/20261204/"
+    },
+    {
+      "klausimas": "Kokią numerio kainą skelbia sodyba „Nieda“?",
+      "atsakymas": "Numerio kaina – nuo 50 iki 100 Eur; kainoraštyje laikotarpis nenurodytas.",
+      "saltinis": "https://www.nieda.lt/kainos/"
+    },
+    {
+      "klausimas": "Ar prie pasirinkto objekto dabar yra laisva nemokama automobilio stovėjimo vieta?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Ar pasirinktas viešbutis turi laisvą šeimos kambarį sausio 1–2 dienomis?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    }
+  ],
+  "suvestine": {
+    "be_darbo_laiko": 47,
+    "be_kainos": 39,
+    "seni_12men": 0,
+    "perziureta": 120,
+    "be_telefono": 56,
+    "atnaujinimo_data_rodoma": false,
+    "taikoma": 55,
+    "klasifikuota": 120
+  },
+  "katalogas_pilnas": true,
+  "katalogo_pastaba": "",
+  "grupe": "A",
+  "rinkodara": true
+}

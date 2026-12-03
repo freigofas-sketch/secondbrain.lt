@@ -1,0 +1,270 @@
+{
+  "klientas": "anyksciai",
+  "rodomas_vardas": "VšĮ Anykščių turizmo ir verslo informacijos centras",
+  "svetaine": "https://infoanyksciai.lt/",
+  "patikrinta": "2026-12-03",
+  "objektu_viso": 12,
+  "katalogas_pilnas": false,
+  "katalogo_pastaba": "Rasta tik dalis katalogo. Nurodytas mažiausias patvirtintas įrašų skaičius. Nepatikrinti laukai neįtraukti į trūkumus: darbo laikas 1, kaina 0. Nulis nepatvirtina duomenų pilnumo. Naudotos oficialių puslapių tekstinės kopijos; dabartinė būsena nepatvirtinta.",
+  "objektai": [
+    {
+      "pavadinimas": "Kaleidoskopas KALOS",
+      "nuoroda": "https://infoanyksciai.lt/lankytinos-vietos/kaleidoskopas-kalos/",
+      "svetaineje": {
+        "darbo_laikas": "III–VII 10:00–18:00",
+        "kaina": "3 Eur asmeniui",
+        "telefonas": "+37065244555"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Antano Baranausko klėtelė",
+      "nuoroda": "https://infoanyksciai.lt/lankytinos-vietos/antano-baranausko-kletele/",
+      "svetaineje": {
+        "darbo_laikas": "VI ir IX mėn.: I–V 8–17, VI 10–18, VII 10–17; VII–VIII mėn.: I–V 9–18, VI 10–18, VII 10–17; X–V mėn.: kasdien 8–17.",
+        "kaina": "Tik klėtelė: 3 Eur; moksleiviams, studentams, pensininkams ir Anykštėno kortelės turėtojams 2 Eur.",
+        "telefonas": "+37068647099"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Siauruko muziejus",
+      "nuoroda": "https://infoanyksciai.lt/lankytinos-vietos/siauruko-muziejus/",
+      "svetaineje": {
+        "darbo_laikas": "XII–IV mėn.: VI–VII 10–17; V mėn.: I–V 10–17, VI 10–19, VII 10–18; VI–X mėn.: I–V 10–18, VI–VII 9–19; XI mėn.: kasdien 10–16:30.",
+        "kaina": "Ekskursija 5 Eur; moksleiviams, studentams, pensininkams ir Anykštėno kortelės turėtojams 4 Eur.",
+        "telefonas": "+37061281067; +37038158015"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Burbiškio dvaras",
+      "nuoroda": "https://infoanyksciai.lt/lankytinos-vietos/burbiskio-dvaras/",
+      "svetaineje": {
+        "darbo_laikas": "Tikslus laikas derinamas telefonu; ekskursijoms būtina išankstinė rezervacija.",
+        "kaina": "Ekskursija 5 Eur asmeniui.",
+        "telefonas": "+37061673095; +37038149255"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Svėdasų krašto (Vaižganto) muziejus",
+      "nuoroda": "https://infoanyksciai.lt/lankytinos-vietos/svedasu-krasto-vaizganto-muziejus/",
+      "svetaineje": {
+        "darbo_laikas": "Grupių ekskursijos registruojamos iš anksto.",
+        "kaina": "",
+        "telefonas": "+37061746782; +37038158109"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Istorijų dvarelis",
+      "nuoroda": "https://infoanyksciai.lt/lankytinos-vietos/istoriju-dvarelis/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37038158107; +37063344506"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Anykščių menų inkubatorius – menų studija",
+      "nuoroda": "https://infoanyksciai.lt/lankytinos-vietos/anyksciu-menu-inkubatorius-menu-studija/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37065244555"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Angelų muziejus – Sakralinio meno centras",
+      "nuoroda": "https://infoanyksciai.lt/lankytinos-vietos/angelu-muziejus-sakralinio-meno-centras/",
+      "svetaineje": {
+        "darbo_laikas": "Nepatikrinta",
+        "kaina": "Kainoraščio nuoroda: https://amenucentras.lt/info/ ; TIC kortelėje išvardytos nemokamo lankymo lengvatos.",
+        "telefonas": "+37038151447"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Kurklių sinagoga",
+      "nuoroda": "https://infoanyksciai.lt/lankytinos-vietos/kurkliu-sinagoga/",
+      "svetaineje": {
+        "darbo_laikas": "Paskelbtas sezoninis grafikas: IV–VII 13–18 iki rugsėjo 21 d.; metai nenurodyti, dabartinis žiemos grafikas nepatvirtintas.",
+        "kaina": "Bilietų pardavimo nuoroda: https://tickets.paysera.com/lt/event/kurkliu-sinagoga ; skaitinės kainos kortelėje nepatvirtintos.",
+        "telefonas": "+37063008100"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Knygnešių Liudvikos ir Stanislovo Didžiulių memorialinė sodyba-muziejus",
+      "nuoroda": "https://infoanyksciai.lt/lankytinos-vietos/knygnesiu-liudvikos-ir-stanislovo-didziuliu-memorialine-sodyba-muziejus/",
+      "svetaineje": {
+        "darbo_laikas": "V–X mėn.: II–VI 8–17; XI–IV mėn.: iš anksto susitarus. Atskirame pranešime ekspozicija uždaryta 2026 m. rugpjūtį.",
+        "kaina": "Ekskursija 2 Eur; moksleiviams, studentams, pensininkams ir Anykštėno kortelės turėtojams 1,50 Eur.",
+        "telefonas": "+37069815458; +37068790933"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Rašytojo Jono Biliūno sodyba – muziejus",
+      "nuoroda": "https://infoanyksciai.lt/lankytinos-vietos/rasytojo-jono-biliuno-sodyba-muziejus/",
+      "svetaineje": {
+        "darbo_laikas": "V–X mėn.: II–VI 10–17; žiemos grafikas šioje kortelėje nepatvirtintas.",
+        "kaina": "Ekskursija 2 Eur; moksleiviams, studentams, pensininkams ir Anykštėno kortelės turėtojams 1,50 Eur.",
+        "telefonas": "+37038151722"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Anykščių Šv. Apaštalo evangelisto Mato bažnyčia",
+      "nuoroda": "https://infoanyksciai.lt/lankytinos-vietos/anyksciu-sv-apastalo-evangelisto-mato-baznycia/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "telefonas"
+      ],
+      "taikoma": false
+    }
+  ],
+  "renginiai": [],
+  "duk": [
+    {
+      "klausimas": "Kiek kainuoja KALOS lankymas?",
+      "atsakymas": "TIC kortelėje nurodyta3 Eur asmeniui.",
+      "saltinis": "https://infoanyksciai.lt/lankytinos-vietos/kaleidoskopas-kalos/"
+    },
+    {
+      "klausimas": "Kaip susisiekti su Istorijų dvareliu?",
+      "atsakymas": "+37038158107; +37063344506",
+      "saltinis": "https://infoanyksciai.lt/lankytinos-vietos/istoriju-dvarelis/"
+    },
+    {
+      "klausimas": "Ar šiandien veikia Kurklių sinagoga?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Ar rytoj yra laisvų ekskursijos vietų?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Ar galima atvykti su augintiniu?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Ar bus laisva automobilio vieta?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    }
+  ],
+  "suvestine": {
+    "perziureta": 12,
+    "be_darbo_laiko": 2,
+    "be_kainos": 3,
+    "be_telefono": 1,
+    "seni_12men": null,
+    "atnaujinimo_data_rodoma": false,
+    "taikoma": 11,
+    "klasifikuota": 12
+  },
+  "grupe": "A",
+  "rinkodara": false
+}

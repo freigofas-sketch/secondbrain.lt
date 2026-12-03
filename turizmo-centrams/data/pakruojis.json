@@ -1,0 +1,207 @@
+{
+  "klientas": "pakruojis",
+  "rodomas_vardas": "Pakruojo verslo informacijos centras",
+  "svetaine": "https://www.pakruojovic.lt/",
+  "patikrinta": "2026-12-03",
+  "objektu_viso": 16,
+  "objektai": [
+    {
+      "pavadinimas": "AKMENĖLIŲ DVARAS",
+      "nuoroda": "https://www.pakruojovic.lt/naujienos/akmeneliu-dvaras/",
+      "svetaineje": {
+        "darbo_laikas": "Dėl apsilankymo susitarti iš anksto.",
+        "kaina": "Lankymas mokamas.",
+        "telefonas": "+37068227676"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "KLOVAINIŲ KRAŠTOTYROS MUZIEJUS",
+      "nuoroda": "https://www.pakruojovic.lt/naujienos/klovainiu-krastotyros-muziejus/",
+      "svetaineje": {
+        "darbo_laikas": "Darbo laikas: darbo dienomis, iš anksto susitarus",
+        "kaina": "",
+        "telefonas": "+37060013063"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "PAKRUOJO „ATŽALYNO“ GIMNAZIJOS MUZIEJUS",
+      "nuoroda": "https://www.pakruojovic.lt/naujienos/pakruojo-atzalyno-gimnazijos-muziejus/",
+      "svetaineje": {
+        "darbo_laikas": "Lankymas iš anksto susitarus.",
+        "kaina": "",
+        "telefonas": "+37068140229"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "ŽEIMELIO SENOS TECHNIKOS IR SENŲ REMONTO ĮRANKIŲ MUZIEJUS",
+      "nuoroda": "https://www.pakruojovic.lt/naujienos/zeimelio-senos-technikos-ir-senu-remonto-irankiu-muziejus/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37067659205"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "JUOZO ČYBO KRAŠTOTYROS RADINIŲ EKSPOZICIJA",
+      "nuoroda": "https://www.pakruojovic.lt/naujienos/juozo-cybo-krastotyros-radiniu-ekspozicija/",
+      "svetaineje": {
+        "darbo_laikas": "Lankymas iš anksto susitarus. Vykstant kolekcijos perkėlimo darbams, kolekcijos lankymas laikinai nevykdomas.",
+        "kaina": "",
+        "telefonas": "+37061859217"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "GAMTOS ARCHITEKTŪROS OBJEKTAI. PETRAŠIŪNŲ DOLOMITO ATODANGA",
+      "nuoroda": "https://www.pakruojovic.lt/naujienos/gamtos-architekturos-objektai-petrasiunu-dolomito-atodanga/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "telefonas"
+      ],
+      "taikoma": false
+    },
+    {
+      "pavadinimas": "GUOSTAGALIO AKMUO VADINAMAS ,,VELNIO KRĖSLU”",
+      "nuoroda": "https://www.pakruojovic.lt/naujienos/guostagalio-akmuo-vadinamas-velnio-kreslu/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "telefonas"
+      ],
+      "taikoma": false
+    },
+    {
+      "pavadinimas": "LINKUVOS ŠVČ. MERGELĖS MARIJOS ŠKAPLIERINĖS BAŽNYČIA IR KARMELITŲ VIENUOLYNAS",
+      "nuoroda": "https://www.pakruojovic.lt/naujienos/linkuvos-svc-mergeles-marijos-skaplierines-baznycia-ir-karmelitu-vienuolynas-2/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37042164216"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [],
+      "taikoma": false
+    }
+  ],
+  "renginiai": [],
+  "duk": [
+    {
+      "klausimas": "Ar rytoj pasirinktoje vietoje bus laisva automobilio stovėjimo vieta?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Ar sausio 1–2 dienomis viešbutyje yra laisvas šeimos kambarys?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Kur šiandien pavalgyti su vaikais?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Ar pasirinktas objektas visiškai pritaikytas vežimėliui?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Kuris restoranas dabar priimtų dešimties žmonių grupę?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Ar galima atvykti su augintiniu?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    }
+  ],
+  "suvestine": {
+    "be_darbo_laiko": 1,
+    "be_kainos": 6,
+    "seni_12men": 0,
+    "perziureta": 12,
+    "be_telefono": 4,
+    "atnaujinimo_data_rodoma": false,
+    "taikoma": 6,
+    "klasifikuota": 12
+  },
+  "katalogas_pilnas": false,
+  "katalogo_pastaba": "Rasta tik dalis katalogo. Nurodytas mažiausias patvirtintas įrašų skaičius.",
+  "grupe": "B",
+  "rinkodara": false
+}

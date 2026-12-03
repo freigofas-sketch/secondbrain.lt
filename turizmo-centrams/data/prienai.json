@@ -1,0 +1,248 @@
+{
+  "klientas": "prienai",
+  "rodomas_vardas": "VšĮ „Prienai“",
+  "svetaine": "https://www.infoprienai.lt/",
+  "patikrinta": "2026-12-03",
+  "objektu_viso": 163,
+  "objektai": [
+    {
+      "pavadinimas": "Prienų krašto muziejus",
+      "nuoroda": "https://www.infoprienai.lt/lankytinos-vietos/prienu-krasto-muziejus/",
+      "svetaineje": {
+        "darbo_laikas": "II 09:00 — 18:00; III 09:00 — 18:00; IV 09:00 — 18:00; V 09:00 — 18:00; VI 10:00 — 16:00",
+        "kaina": "",
+        "telefonas": "+37031960379; +37065299077"
+      },
+      "rasta": {
+        "laukas": "kaina",
+        "reiksme": "Ekspozicijos lankymas suaugusiajam – 2 Eur.",
+        "saltinis": "https://www.prienumuziejus.lt/paslaugos/",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Skriaudžių buities muziejus",
+      "nuoroda": "https://www.infoprienai.lt/lankytinos-vietos/skriaudziu-buities-muziejus-kalendoriu-ekspozicija/",
+      "svetaineje": {
+        "darbo_laikas": "II 09:00 — 18:00; III 09:00 — 18:00; IV 09:00 — 18:00; V 09:00 — 18:00; VI 10:00 — 16:00",
+        "kaina": "",
+        "telefonas": "+37061470958"
+      },
+      "rasta": {
+        "laukas": "kaina",
+        "reiksme": "Ekspozicijos lankymas suaugusiajam – 2 Eur.",
+        "saltinis": "https://www.prienumuziejus.lt/paslaugos/",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Veiverių krašto istorijos muziejus. Legendinio partizano Juozo Lukšos-Daumanto ekspozicija",
+      "nuoroda": "https://www.infoprienai.lt/lankytinos-vietos/veiveriu-krasto-istorijos-muziejus-legendinio-partizano-juozo-luksos-daumanto-ekspozicija/",
+      "svetaineje": {
+        "darbo_laikas": "III 08:00 — 13:00; IV 08:00 — 13:00; V 08:00 — 13:00; VI 10:00 — 15:00",
+        "kaina": "",
+        "telefonas": "+37064461951"
+      },
+      "rasta": {
+        "laukas": "kaina",
+        "reiksme": "Ekspozicijos lankymas suaugusiajam – 2 Eur.",
+        "saltinis": "https://www.prienumuziejus.lt/paslaugos/",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Daukšiagirės dvaras",
+      "nuoroda": "https://www.infoprienai.lt/apgyvendinimas/dauksiagires-dvaras/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37069829259; +37068718769"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Prienų kultūros ir laisvalaikio centro kavinė „Redokas“",
+      "nuoroda": "https://www.infoprienai.lt/maistas/kavine-redokas/",
+      "svetaineje": {
+        "darbo_laikas": "I 11:00 — 17:00; II 11:00 — 17:00; III 11:00 — 17:00; IV 11:00 — 17:00; V 11:00 — 17:00",
+        "kaina": "",
+        "telefonas": "+37061379056"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Prienų baseinas",
+      "nuoroda": "https://www.infoprienai.lt/pramogos-ka-veikti/prienu-baseinas/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina",
+        "telefonas"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Dvaro bravoro menė",
+      "nuoroda": "https://www.infoprienai.lt/apgyvendinimas/dvaro-bravoro-mene/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37069995675; +37068991445"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Balbieriškio dvaro parkas",
+      "nuoroda": "https://www.infoprienai.lt/lankytinos-vietos/balbieriskio-dvaro-parkas/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": ""
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "telefonas"
+      ],
+      "taikoma": false
+    }
+  ],
+  "renginiai": [
+    {
+      "pavadinimas": "Virtualios realybės kino erdvių tinklo „Hexa Cinema“ turas „Lietuva 360°“",
+      "data": "2026-12-04",
+      "saltinis": "https://www.infoprienai.lt/renginys/virtualios-realybes-kino-erdviu-tinklo-hexa-cinema-turas-lietuva-360/20261204/",
+      "vieta": "Prienų kultūros ir laisvalaikio centras Vytauto g. 35, Prienai",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "Kūrybinės dirbtuvės „Piname šventinį laukimą“",
+      "data": "2026-12-04",
+      "saltinis": "https://www.infoprienai.lt/renginys/kurybines-dirbtuves-piname-sventini-laukima/20261204/",
+      "vieta": "Šilavoto laisvalaikio salė 3318 11, Šilavotas",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "Dailininko Mariaus Jonučio darbų parodos „Žalia“ atidarymas",
+      "data": "2026-12-04",
+      "saltinis": "https://www.infoprienai.lt/renginys/dailininko-mariaus-jonucio-darbu-parodos-zalia-atidarymas/20261204/",
+      "vieta": "Prienų kultūros ir laisvalaikio centras Vytauto g. 35, Prienai",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "Advento šviesos šventė Veiveriuose",
+      "data": "2026-12-04",
+      "saltinis": "https://www.infoprienai.lt/renginys/advento-sviesos-svente-veiveriuose/20261204/",
+      "vieta": "Veiveriai",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "Adventinio vainiko dirbtuvės",
+      "data": "2026-12-04",
+      "saltinis": "https://www.infoprienai.lt/renginys/adventinio-vainiko-dirbtuves/20261204/",
+      "vieta": "Želkūnų kaimo bendruomenė Liepų g. 7-14, Vyšniūnų k., Prienų r.",
+      "yra_svetaineje": true
+    }
+  ],
+  "duk": [
+    {
+      "klausimas": "Kiek kainuoja apsilankymas: Prienų krašto muziejus?",
+      "atsakymas": "Ekspozicijos lankymas suaugusiajam – 2 Eur.",
+      "saltinis": "https://www.prienumuziejus.lt/paslaugos/"
+    },
+    {
+      "klausimas": "Kiek kainuoja apsilankymas: Skriaudžių buities muziejus?",
+      "atsakymas": "Ekspozicijos lankymas suaugusiajam – 2 Eur.",
+      "saltinis": "https://www.prienumuziejus.lt/paslaugos/"
+    },
+    {
+      "klausimas": "Kiek kainuoja apsilankymas: Veiverių krašto istorijos muziejus. Legendinio partizano Juozo Lukšos-Daumanto ekspozicija?",
+      "atsakymas": "Ekspozicijos lankymas suaugusiajam – 2 Eur.",
+      "saltinis": "https://www.prienumuziejus.lt/paslaugos/"
+    },
+    {
+      "klausimas": "Kur pavalgyti su vaikais ir rasti vaikų meniu?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Kur netoli pasirinkto objekto nemokamai palikti automobilį?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Ar galima aplankyti objektus su šunimi?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    }
+  ],
+  "suvestine": {
+    "be_darbo_laiko": 4,
+    "be_kainos": 8,
+    "seni_12men": 0,
+    "perziureta": 11,
+    "be_telefono": 2,
+    "atnaujinimo_data_rodoma": false,
+    "taikoma": 9,
+    "klasifikuota": 11
+  },
+  "katalogas_pilnas": false,
+  "katalogo_pastaba": "Rasta tik dalis katalogo. Nurodytas mažiausias patvirtintas įrašų skaičius.",
+  "grupe": "B",
+  "rinkodara": true
+}

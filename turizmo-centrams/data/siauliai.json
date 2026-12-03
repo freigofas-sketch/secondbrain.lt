@@ -1,0 +1,250 @@
+{
+  "klientas": "siauliai",
+  "rodomas_vardas": "Šiaulių turizmo informacijos centras",
+  "svetaine": "https://www.visitsiauliai.lt/",
+  "patikrinta": "2026-12-03",
+  "objektu_viso": 836,
+  "objektai": [
+    {
+      "pavadinimas": "AJJU MENO MUZIEJUS",
+      "nuoroda": "https://www.visitsiauliai.lt/lankytinos-vietos/ajju-meno-muziejus/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37067292700"
+      },
+      "rasta": {
+        "laukas": "darbo_laikas",
+        "reiksme": "Pagal Kelmės TIC skelbiamą informaciją: II–VII 13:00–19:00.",
+        "saltinis": "https://www.infokelme.lt/lankytinos-vietos/ajju-meno-muziejus/",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "JONAITIŠKIŲ DVARAS",
+      "nuoroda": "https://www.visitsiauliai.lt/apgyvendinimas/jonaitiskiu-dvaras/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37065246496"
+      },
+      "rasta": {
+        "laukas": "darbo_laikas",
+        "reiksme": "Skelbiamas darbo laikas: 24/7.",
+        "saltinis": "https://jonaitiskiudvaras.lt/kontaktai/",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "„RŪTOS“ ŠOKOLADO MUZIEJUS",
+      "nuoroda": "https://www.visitsiauliai.lt/lankytinos-vietos/rutos-sokolado-muziejus/",
+      "svetaineje": {
+        "darbo_laikas": "II 10:00 — 19:00; III 10:00 — 19:00; IV 10:00 — 19:00; V 10:00 — 19:00; VI 10:00 — 17:00",
+        "kaina": "",
+        "telefonas": "+37041523212; +37061041050"
+      },
+      "rasta": {
+        "laukas": "kaina",
+        "reiksme": "Muziejaus lankymas suaugusiajam – 6 Eur.",
+        "saltinis": "https://www.ruta.lt/kainos/",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "AKMENĖS SVEČIŲ NAMAI „ŠYPSENA“",
+      "nuoroda": "https://www.visitsiauliai.lt/apgyvendinimas/akmenes-sveciu-namai-sypsena/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37069917983"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "BUBIŲ DVARO BRAVORAS",
+      "nuoroda": "https://www.visitsiauliai.lt/maistas/bubiu-dvaro-bravoras/",
+      "svetaineje": {
+        "darbo_laikas": "IV 12:00 — 20:00; V 12:00 — 23:00; VI 12:00 — 23:00; VII 12:00 — 20:00",
+        "kaina": "",
+        "telefonas": "+37063194444"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "BUDRAIČIŲ BASEINAS",
+      "nuoroda": "https://www.visitsiauliai.lt/pramogos-ka-veikti/budraiciu-baseinas/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37061122185"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "AKMENĖS GIMNAZIJOS KIVYLIŲ SKYRIAUS MUZIEJUS „ŽEMAITĖŠKA TROBA“",
+      "nuoroda": "https://www.visitsiauliai.lt/lankytinos-vietos/akmenes-gimnazijos-kivyliu-skyriaus-muziejus-zemaiteska-troba/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37042537239"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "MAR'VILL",
+      "nuoroda": "https://www.visitsiauliai.lt/maistas/greito-maisto-restoranas-mar-vill/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37063167288"
+      },
+      "rasta": {
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
+      ],
+      "taikoma": true
+    }
+  ],
+  "renginiai": [
+    {
+      "pavadinimas": "Saldumynų ir šokolado festivalis",
+      "data": "2026-12-04",
+      "saltinis": "https://www.visitsiauliai.lt/renginys/saldumynu-ir-sokolado-festivalis/20261204/",
+      "vieta": "Šiaulių bulvaras (Varpo ir Dvaro gatvių atkarpa) bei miesto erdvės",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "Alanas Chošnau | NAUJAS PULSAS",
+      "data": "2026-12-04",
+      "saltinis": "https://www.visitsiauliai.lt/renginys/alanas-chosnau-naujas-pulsas/20261204/",
+      "vieta": "Koncertų salė „Saulė“ Tilžės g. 140",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "Kalėdinių miniatiūrų parodos „Jau atvažiuoja šventa Kalėda“ atidarymas ir folkloro ansamblio „Salduvė“ kalėdinių giesmių koncertas",
+      "data": "2026-12-04",
+      "saltinis": "https://www.visitsiauliai.lt/renginys/kalediniu-miniatiuru-parodos-jau-atvaziuoja-sventa-kaleda-atidarymas-ir-folkloro-ansamblio-salduve-kalediniu-giesmiu-koncertas/20261204/",
+      "vieta": "Šiaulių kultūros centro galerija „Laiptai“ Žemaitės g.83",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "REMYGA",
+      "data": "2026-12-04",
+      "saltinis": "https://www.visitsiauliai.lt/renginys/remyga-3/20261204/",
+      "vieta": "Valstybinis Šiaulių dramos teatras",
+      "yra_svetaineje": true
+    },
+    {
+      "pavadinimas": "Tebunie šviesa. Advento akordas /Šiauliai",
+      "data": "2026-12-04",
+      "saltinis": "https://www.visitsiauliai.lt/renginys/tebunie-sviesa-advento-akordas-siauliai-1/20261204/",
+      "vieta": "Šiaulių Švč. Mergelės Marijos nekaltojo prasidėjimo bažnyčia Gegužių g. 57",
+      "yra_svetaineje": true
+    }
+  ],
+  "duk": [
+    {
+      "klausimas": "Kada galima apsilankyti: AJJU MENO MUZIEJUS?",
+      "atsakymas": "Pagal Kelmės TIC skelbiamą informaciją: II–VII 13:00–19:00.",
+      "saltinis": "https://www.infokelme.lt/lankytinos-vietos/ajju-meno-muziejus/"
+    },
+    {
+      "klausimas": "Kiek kainuoja apsilankymas: „RŪTOS“ ŠOKOLADO MUZIEJUS?",
+      "atsakymas": "Muziejaus lankymas suaugusiajam – 6 Eur.",
+      "saltinis": "https://www.ruta.lt/kainos/"
+    },
+    {
+      "klausimas": "Kada galima apsilankyti: JONAITIŠKIŲ DVARAS?",
+      "atsakymas": "Skelbiamas darbo laikas: 24/7.",
+      "saltinis": "https://jonaitiskiudvaras.lt/kontaktai/"
+    },
+    {
+      "klausimas": "Kur pavalgyti su vaikais ir rasti vaikų meniu?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Kur netoli pasirinkto objekto nemokamai palikti automobilį?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    },
+    {
+      "klausimas": "Ar galima aplankyti objektus su šunimi?",
+      "atsakymas": "Nežinau, perduodu darbuotojai",
+      "saltinis": ""
+    }
+  ],
+  "suvestine": {
+    "be_darbo_laiko": 8,
+    "be_kainos": 10,
+    "seni_12men": 0,
+    "perziureta": 15,
+    "be_telefono": 0,
+    "atnaujinimo_data_rodoma": false,
+    "taikoma": 15,
+    "klasifikuota": 15
+  },
+  "katalogas_pilnas": false,
+  "katalogo_pastaba": "Rasta tik dalis katalogo. Nurodytas mažiausias patvirtintas įrašų skaičius.",
+  "grupe": "A",
+  "rinkodara": false
+}
