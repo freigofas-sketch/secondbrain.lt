@@ -6,6 +6,25 @@
   "objektu_viso": 230,
   "objektai": [
     {
+      "pavadinimas": "KLEBONIŠKIŲ KAIMO BUITIES MUZIEJUS",
+      "nuoroda": "https://www.inforadviliskis.lt/lankytinos-vietos/daugyvenes-kulturos-istorijos-muziejus-draustinis/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "Kleboniškių kaimo buities ekspozicijos bilietas suaugusiajam – 5 Eur.",
+        "telefonas": "+37061112053; +37042256110"
+      },
+      "rasta": {
+        "laukas": "darbo_laikas",
+        "reiksme": "Kleboniškių kaimo buities skyrius lapkričio–kovo mėn.: II–VI 8:00–17:00.",
+        "saltinis": "https://www.daugyvenesmuziejus.lt/darbo-laikas/",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "darbo_laikas"
+      ],
+      "taikoma": true
+    },
+    {
       "pavadinimas": "„JONAITIŠKIŲ DVARAS“",
       "nuoroda": "https://www.inforadviliskis.lt/apgyvendinimas/jonaitiskiu-dvaras/",
       "svetaineje": {
@@ -22,25 +41,6 @@
       "truksta": [
         "darbo_laikas",
         "kaina"
-      ],
-      "taikoma": true
-    },
-    {
-      "pavadinimas": "KLEBONIŠKIŲ KAIMO BUITIES MUZIEJUS",
-      "nuoroda": "https://www.inforadviliskis.lt/lankytinos-vietos/daugyvenes-kulturos-istorijos-muziejus-draustinis/",
-      "svetaineje": {
-        "darbo_laikas": "",
-        "kaina": "Kleboniškių kaimo buities ekspozicijos bilietas suaugusiajam – 5 Eur.",
-        "telefonas": "+37061112053; +37042256110"
-      },
-      "rasta": {
-        "laukas": "darbo_laikas",
-        "reiksme": "Kleboniškių kaimo buities skyrius lapkričio–kovo mėn.: II–VI 8:00–17:00.",
-        "saltinis": "https://www.daugyvenesmuziejus.lt/darbo-laikas/",
-        "data": "2026-12-03"
-      },
-      "truksta": [
-        "darbo_laikas"
       ],
       "taikoma": true
     },

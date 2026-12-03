@@ -120,10 +120,10 @@
         "telefonas": "+37065922966; +37069979409"
       },
       "rasta": {
-        "laukas": "",
-        "reiksme": "",
-        "saltinis": "",
-        "data": ""
+        "laukas": "kaina",
+        "reiksme": "Muziejaus lankymas ir edukacijos nemokami.",
+        "saltinis": "https://www.pinigumuziejus.lt/lt/kontaktai",
+        "data": "2026-12-03"
       },
       "truksta": [
         "kaina"
