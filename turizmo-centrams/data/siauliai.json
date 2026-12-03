@@ -6,21 +6,39 @@
   "objektu_viso": 836,
   "objektai": [
     {
+      "pavadinimas": "„Rūtos“ šokolado muziejus",
+      "nuoroda": "https://www.visitsiauliai.lt/lankytinos-vietos/rutos-sokolado-muziejus/",
+      "svetaineje": {
+        "darbo_laikas": "II 10:00 — 19:00; III 10:00 — 19:00; IV 10:00 — 19:00; V 10:00 — 19:00; VI 10:00 — 17:00",
+        "kaina": "",
+        "telefonas": "+37041523212; +37061041050"
+      },
+      "rasta": {
+        "laukas": "kaina",
+        "reiksme": "Muziejaus lankymas suaugusiesiems: 6 Eur.",
+        "saltinis": "https://www.ruta.lt/kainos/",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
       "pavadinimas": "AJJU MENO MUZIEJUS",
       "nuoroda": "https://www.visitsiauliai.lt/lankytinos-vietos/ajju-meno-muziejus/",
       "svetaineje": {
-        "darbo_laikas": "",
+        "darbo_laikas": "Muziejus dirba II-VII nuo 13 iki 19 val.",
         "kaina": "",
         "telefonas": "+37067292700"
       },
       "rasta": {
-        "laukas": "darbo_laikas",
-        "reiksme": "Pagal Kelmės TIC skelbiamą informaciją: II–VII 13:00–19:00.",
-        "saltinis": "https://www.infokelme.lt/lankytinos-vietos/ajju-meno-muziejus/",
-        "data": "2026-12-03"
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
       },
       "truksta": [
-        "darbo_laikas",
         "kaina"
       ],
       "taikoma": true
@@ -41,25 +59,6 @@
       },
       "truksta": [
         "darbo_laikas",
-        "kaina"
-      ],
-      "taikoma": true
-    },
-    {
-      "pavadinimas": "„RŪTOS“ ŠOKOLADO MUZIEJUS",
-      "nuoroda": "https://www.visitsiauliai.lt/lankytinos-vietos/rutos-sokolado-muziejus/",
-      "svetaineje": {
-        "darbo_laikas": "II 10:00 — 19:00; III 10:00 — 19:00; IV 10:00 — 19:00; V 10:00 — 19:00; VI 10:00 — 17:00",
-        "kaina": "",
-        "telefonas": "+37041523212; +37061041050"
-      },
-      "rasta": {
-        "laukas": "kaina",
-        "reiksme": "Muziejaus lankymas suaugusiajam – 6 Eur.",
-        "saltinis": "https://www.ruta.lt/kainos/",
-        "data": "2026-12-03"
-      },
-      "truksta": [
         "kaina"
       ],
       "taikoma": true
@@ -107,7 +106,7 @@
       "pavadinimas": "BUDRAIČIŲ BASEINAS",
       "nuoroda": "https://www.visitsiauliai.lt/pramogos-ka-veikti/budraiciu-baseinas/",
       "svetaineje": {
-        "darbo_laikas": "",
+        "darbo_laikas": "Pirmadienį-penktadienį nuo 16 iki 21 val.; šeštadienį-sekmadienį nuo 13 iki 21 val.",
         "kaina": "",
         "telefonas": "+37061122185"
       },
@@ -118,7 +117,6 @@
         "data": ""
       },
       "truksta": [
-        "darbo_laikas",
         "kaina"
       ],
       "taikoma": true
@@ -234,7 +232,7 @@
     }
   ],
   "suvestine": {
-    "be_darbo_laiko": 8,
+    "be_darbo_laiko": 6,
     "be_kainos": 10,
     "seni_12men": 0,
     "perziureta": 15,

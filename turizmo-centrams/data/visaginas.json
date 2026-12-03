@@ -6,26 +6,6 @@
   "objektu_viso": 87,
   "objektai": [
     {
-      "pavadinimas": "Viešbutis „Kornealita“",
-      "nuoroda": "https://www.visitvisaginas.lt/produktas/apsistok/viesbutis-kornealita/",
-      "svetaineje": {
-        "darbo_laikas": "",
-        "kaina": "",
-        "telefonas": "+37066008554"
-      },
-      "rasta": {
-        "laukas": "kaina",
-        "reiksme": "Viešbučio SPA / pirties paslaugos – nuo 55 Eur už mažiausiai 2 val.; papildoma valanda – 20 Eur. Tai SPA, ne nakvynės kaina.",
-        "saltinis": "https://www.kornealita.lt/sporto-sale-ir-spa",
-        "data": "2026-12-03"
-      },
-      "truksta": [
-        "darbo_laikas",
-        "kaina"
-      ],
-      "taikoma": true
-    },
-    {
       "pavadinimas": "Visagino miesto muziejus",
       "nuoroda": "https://www.visitvisaginas.lt/produktas/pamatyk-ir-patirk/lankytinos-vietos/visagino-miesto-muziejus/",
       "svetaineje": {
@@ -35,11 +15,31 @@
       },
       "rasta": {
         "laukas": "kaina",
-        "reiksme": "Skelbiamame muziejaus kainyne bilietas suaugusiajam – 4 Eur.",
+        "reiksme": "Muziejaus lankymas suaugusiesiems: 4 Eur.",
         "saltinis": "https://www.visaginomuziejus.lt/wp-content/uploads/2024/07/Visagino-miesto-muziejaus-teikiamu-paslaugu-ikainiai.pdf",
         "data": "2026-12-03"
       },
       "truksta": [
+        "kaina"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Viešbutis „Kornealita“",
+      "nuoroda": "https://www.visitvisaginas.lt/produktas/apsistok/viesbutis-kornealita/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37066008554"
+      },
+      "rasta": {
+        "laukas": "kaina",
+        "reiksme": "SPA ir pirtis: nuo 55 Eur už 2 val., papildoma valanda 20 Eur.",
+        "saltinis": "https://www.kornealita.lt/sporto-sale-ir-spa",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "darbo_laikas",
         "kaina"
       ],
       "taikoma": true

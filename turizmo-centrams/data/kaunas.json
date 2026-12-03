@@ -6,17 +6,17 @@
   "objektu_viso": 581,
   "objektai": [
     {
-      "pavadinimas": "A. Žmuidzinavičiaus kūrinių ir rinkinių muziejus (velnių ekspozicija)",
-      "nuoroda": "https://kaunasin.lt/ka-veikti/a-zmuidzinaviciaus-kuriniu-ir-rinkiniu-muziejus-velniu-ekspozicija/",
+      "pavadinimas": "Kauno miesto muziejaus J. Gruodžio skyrius",
+      "nuoroda": "https://kaunasin.lt/ka-pamatyti/kauno-miesto-muziejaus-j-gruodzio-skyrius/",
       "svetaineje": {
         "darbo_laikas": "",
         "kaina": "",
         "telefonas": ""
       },
       "rasta": {
-        "laukas": "darbo_laikas",
-        "reiksme": "Nuo 2026 m. gruodžio 1 d. laikinai uždaryta dėl ekspozicijų atnaujinimo darbų.",
-        "saltinis": "https://ciurlionis.lt/kontaktai/",
+        "laukas": "kaina",
+        "reiksme": "Bilietas suaugusiajam: 2 Eur.",
+        "saltinis": "https://kaunomuziejus.lt/susiplanuok-apsilankyma-juozo-gruodzio-namai/",
         "data": "2026-12-03"
       },
       "truksta": [
@@ -27,22 +27,20 @@
       "taikoma": true
     },
     {
-      "pavadinimas": "Kauno miesto muziejaus J. Gruodžio skyrius",
-      "nuoroda": "https://kaunasin.lt/ka-pamatyti/kauno-miesto-muziejaus-j-gruodzio-skyrius/",
+      "pavadinimas": "A. Žmuidzinavičiaus kūrinių ir rinkinių muziejus (velnių ekspozicija)",
+      "nuoroda": "https://kaunasin.lt/ka-veikti/a-zmuidzinaviciaus-kuriniu-ir-rinkiniu-muziejus-velniu-ekspozicija/",
       "svetaineje": {
-        "darbo_laikas": "",
-        "kaina": "",
+        "darbo_laikas": "Nuo 2026 m. gruodžio 1 d. laikinai neveiks. II, III, V 11.00–17.00; IV 11.00–19.00; VI, VII 10.00–17.00",
+        "kaina": "Suaugusiems 8 EUR; moksleiviams, studentams, senjorams 4 EUR",
         "telefonas": ""
       },
       "rasta": {
-        "laukas": "kaina",
-        "reiksme": "Suaugusiojo bilietas – 2 Eur.",
-        "saltinis": "https://kaunomuziejus.lt/susiplanuok-apsilankyma-juozo-gruodzio-namai/",
-        "data": "2026-12-03"
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
       },
       "truksta": [
-        "darbo_laikas",
-        "kaina",
         "telefonas"
       ],
       "taikoma": true
@@ -93,7 +91,7 @@
       "pavadinimas": "AB „Stumbras“ muziejus",
       "nuoroda": "https://kaunasin.lt/ka-veikti/ab-stumbras-muziejus/",
       "svetaineje": {
-        "darbo_laikas": "",
+        "darbo_laikas": "Ekskursijos priimamos tik iš anksto užsiregistravus",
         "kaina": "",
         "telefonas": ""
       },
@@ -104,7 +102,6 @@
         "data": ""
       },
       "truksta": [
-        "darbo_laikas",
         "kaina",
         "telefonas"
       ],
@@ -114,7 +111,7 @@
       "pavadinimas": "Amsterdamo mokyklos muziejus",
       "nuoroda": "https://kaunasin.lt/ka-veikti/amsterdamo-mokyklos-muziejus-ekskursija-kelione-laiku-i-1928-m-kauna/",
       "svetaineje": {
-        "darbo_laikas": "",
+        "darbo_laikas": "Muziejų aplankyti galima tik patyriminių ekskursijų metu, registracija",
         "kaina": "",
         "telefonas": ""
       },
@@ -125,7 +122,6 @@
         "data": ""
       },
       "truksta": [
-        "darbo_laikas",
         "kaina",
         "telefonas"
       ],
@@ -135,7 +131,7 @@
       "pavadinimas": "Art deco muziejus (ekskursija į tarpukario butą “Kelionė laiku”)",
       "nuoroda": "https://kaunasin.lt/ka-veikti/art-deco-muziejus-ekskursija-i-tarpukario-buta-kelione-laiku/",
       "svetaineje": {
-        "darbo_laikas": "",
+        "darbo_laikas": "Muziejų aplankyti galima tik patyriminių ekskursijų metu, registracija",
         "kaina": "",
         "telefonas": ""
       },
@@ -146,7 +142,6 @@
         "data": ""
       },
       "truksta": [
-        "darbo_laikas",
         "kaina",
         "telefonas"
       ],
@@ -206,8 +201,8 @@
     }
   ],
   "suvestine": {
-    "be_darbo_laiko": 10,
-    "be_kainos": 10,
+    "be_darbo_laiko": 3,
+    "be_kainos": 7,
     "seni_12men": 0,
     "perziureta": 12,
     "be_telefono": 12,

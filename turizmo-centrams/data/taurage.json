@@ -6,26 +6,6 @@
   "objektu_viso": 135,
   "objektai": [
     {
-      "pavadinimas": "Greito maisto restoranas „Hesburger”",
-      "nuoroda": "https://turizmas.taurage.lt/kur-pavalgyti-taurageje/greito-maisto-restoranas-hesburger/",
-      "svetaineje": {
-        "darbo_laikas": "",
-        "kaina": "",
-        "telefonas": "+37061342169"
-      },
-      "rasta": {
-        "laukas": "darbo_laikas",
-        "reiksme": "I–IV ir VII 9:00–22:00; V–VI 9:00–23:00.",
-        "saltinis": "https://www.hesburger.lt/restoranai?tid=1300",
-        "data": "2026-12-03"
-      },
-      "truksta": [
-        "darbo_laikas",
-        "kaina"
-      ],
-      "taikoma": true
-    },
-    {
       "pavadinimas": "Skaudvilės krašto muziejus",
       "nuoroda": "https://turizmas.taurage.lt/ka-veikti-taurageje/lankytinos-vietos/skaudviles-krasto-muziejus/",
       "svetaineje": {
@@ -43,6 +23,26 @@
         "darbo_laikas",
         "kaina",
         "telefonas"
+      ],
+      "taikoma": true
+    },
+    {
+      "pavadinimas": "Greito maisto restoranas „Hesburger“",
+      "nuoroda": "https://turizmas.taurage.lt/kur-pavalgyti-taurageje/greito-maisto-restoranas-hesburger/",
+      "svetaineje": {
+        "darbo_laikas": "",
+        "kaina": "",
+        "telefonas": "+37061342169"
+      },
+      "rasta": {
+        "laukas": "darbo_laikas",
+        "reiksme": "I–IV ir VII 9:00–22:00; V–VI 9:00–23:00.",
+        "saltinis": "https://www.hesburger.lt/restoranai?tid=1300",
+        "data": "2026-12-03"
+      },
+      "truksta": [
+        "darbo_laikas",
+        "kaina"
       ],
       "taikoma": true
     },

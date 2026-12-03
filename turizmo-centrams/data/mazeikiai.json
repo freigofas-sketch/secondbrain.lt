@@ -6,17 +6,17 @@
   "objektu_viso": 223,
   "objektai": [
     {
-      "pavadinimas": "Naikių Sodyba",
-      "nuoroda": "https://visit.mazeikiai.lt/apgyvendinimas/naikiu-sodyba/",
+      "pavadinimas": "Dautarų dvaras",
+      "nuoroda": "https://visit.mazeikiai.lt/apgyvendinimas/dautaru-davras/",
       "svetaineje": {
         "darbo_laikas": "",
         "kaina": "",
-        "telefonas": "+37062715915"
+        "telefonas": "+37068618679"
       },
       "rasta": {
-        "laukas": "darbo_laikas",
-        "reiksme": "Nakvynei atvykimas nuo 14:00, išvykimas iki 12:00; kitą laiką reikia suderinti.",
-        "saltinis": "https://naikiusodyba.lt/",
+        "laukas": "kaina",
+        "reiksme": "Parko lankymas: 3 Eur asmeniui, kasdien 12:00–17:00; rūmų lankymas: 5 Eur, tik rezervavus iš anksto.",
+        "saltinis": "https://dautarai.lt/paslaugos/",
         "data": "2026-12-03"
       },
       "truksta": [
@@ -26,18 +26,18 @@
       "taikoma": true
     },
     {
-      "pavadinimas": "DAUTARŲ DVARAS",
-      "nuoroda": "https://visit.mazeikiai.lt/apgyvendinimas/dautaru-davras/",
+      "pavadinimas": "Naikių sodyba",
+      "nuoroda": "https://visit.mazeikiai.lt/apgyvendinimas/naikiu-sodyba/",
       "svetaineje": {
         "darbo_laikas": "",
         "kaina": "",
-        "telefonas": "+37068618679"
+        "telefonas": "+37062715915"
       },
       "rasta": {
-        "laukas": "kaina",
-        "reiksme": "Dvaro nuoma šventei su miegamaisiais ir sale – nuo 40 Eur asmeniui.",
-        "saltinis": "https://dautarai.lt/paslaugos/",
-        "data": "2026-12-03"
+        "laukas": "",
+        "reiksme": "",
+        "saltinis": "",
+        "data": ""
       },
       "truksta": [
         "darbo_laikas",
@@ -55,7 +55,7 @@
       },
       "rasta": {
         "laukas": "kaina",
-        "reiksme": "Dvivietis kambarys – 40 Eur su PVM, be pusryčių; kainyno lentelėje laikotarpis nenurodytas.",
+        "reiksme": "Dvivietis kambarys: 40 Eur, be pusryčių.",
         "saltinis": "https://www.valina.lt",
         "data": "2026-12-03"
       },
